@@ -13,6 +13,8 @@ On connaît la chanson avant de savoir lire. On sait moins pourquoi le pont s’
 
 Ce guide s’adresse à ceux qui en veulent un peu plus : quel billet prendre, ce qui est fermé pour travaux, quand les rues se vident et ce que d’autres voyageurs auraient aimé savoir. Pour les histoires, notre [balade audioguidée dans Avignon](#audio) part des remparts, près de la gare, et se termine au pont : 23 étapes, une carte hors ligne et environ une heure et demie d’audio que vous lancez vous-même.
 
+Vous y trouverez aussi ce que les brochures passent sous silence : pourquoi le lundi complique tout, quels parkings sont gratuits et en quoi les [horaires officiels](https://palais-des-papes.com/) diffèrent de ce qu’écrivent de vieux articles.
+
 ---
 
 ## Avignon en un coup d’œil
@@ -37,7 +39,7 @@ Ce guide s’adresse à ceux qui en veulent un peu plus : quel billet prendre, 
 
 En 1309, un pape s’installe ici plutôt qu’à Rome. Ses successeurs y restent une bonne partie du XIVe siècle, et une ville moyenne au bord d’un fleuve doit soudain loger une cour, ses banquiers, ses juristes et tous ceux qui ont quelque chose à demander. Presque tout ce que l’on vient voir date de cette bousculade.
 
-Le résultat tient dans un mouchoir de poche : le plus grand palais gothique du monde, une cathédrale, un pont rompu et un jardin sur un rocher, à quelques minutes les uns des autres, derrière des remparts dont on peut faire le tour. L’ensemble est inscrit à l’UNESCO depuis 1995.
+Le résultat tient dans un mouchoir de poche : le plus grand palais gothique du monde, une cathédrale, un pont rompu et un jardin sur un rocher, à quelques minutes les uns des autres, derrière des remparts dont on peut faire le tour. L’ensemble est [inscrit à l’UNESCO](https://whc.unesco.org/fr/list/228) depuis 1995.
 
 Ce que l’on vient y chercher :
 
@@ -190,7 +192,9 @@ Non. C’est un produit TouringBee à part : 9,99 €, valable un an, utilisab
 
 ## Continuer la visite
 
-Choisissez la page qui répond à votre prochaine question.
+Vous en savez déjà plus sur Avignon que la plupart des gens qui descendent du train. Choisissez un jour qui n’est pas un lundi, tranchez entre une et deux journées, prenez le billet jumelé. La ville fait le reste, surtout tôt le matin, quand les rues sont vides et les boulangeries non.
+
+Le palais et le pont racontent ce que les papes et les bâtisseurs ont fait ici. Pour ce qui s’est passé dans les rues entre les deux, emportez [notre balade audio](#audio). Sinon, ouvrez la page qui répond à votre prochaine question.
 
 - [Palais des Papes et pont : billets et horaires](/palais-des-papes-tickets/)
 - [Visiter Avignon heure par heure](/how-to-visit-avignon/)

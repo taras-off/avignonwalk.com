@@ -13,6 +13,8 @@ Los dos monumentos famosos están en el extremo norte del casco antiguo, y la ge
 
 Fuera hay pocos carteles útiles. El [paseo con audioguía](#audio) pasa por casi todos estos lugares y cuenta qué ocurrió en ellos, por 9,99 €. Aquí va la parte práctica.
 
+Esta página es para elegir, no para tachar casillas. De cada lugar tienes el precio, el día de cierre, el tiempo que lleva y una razón para ir o para no ir. Primero van los de pago, porque hay que planificarlos, y luego los gratuitos, porque suelen ser los que se recuerdan. Después de la tabla hay un plano con números.
+
 ---
 
 ## Los lugares de un vistazo
@@ -29,6 +31,8 @@ Fuera hay pocos carteles útiles. El [paseo con audioguía](#audio) pasa por cas
 | **Museos Calvet y Lapidario** | Gratis | Lunes | 45 min cada uno |
 
 *Precios y días de cierre comprobados el 23 de diciembre de 2026.*
+
+<figure class="map"><img src="/img/map-avignon-1000.webp" srcset="/img/map-avignon-640.webp 640w, /img/map-avignon-1000.webp 1000w" sizes="(max-width:760px) 100vw, 720px" width="1000" height="920" loading="lazy" alt="Plano del centro de Aviñón con los lugares principales numerados"><figcaption>1 Palacio de los Papas · 2 puente de Aviñón · 3 catedral y Rocher des Doms · 4 Petit Palais · 5 plaza del Reloj · 6 Les Halles · 7 calle de los Tintoreros · 8 Museo Calvet · 9 Museo Lapidario · A estación Avignon Centre · B Porte de l’Oulle (autobús 20) · C la vista de postal, en Barthelasse. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></figcaption></figure>
 
 ---
 
@@ -66,7 +70,15 @@ Un jardín sobre la roca, encima del río: patos, sombra, un reloj de sol y vist
 
 **Obras:** una parte reabrió el 28 de febrero de 2026. La segunda fase está prevista de septiembre de 2026 a junio de 2027 y afecta a las rampas y al mirador. No se admiten perros.
 
-Si la terraza está cerrada, el tejado del palacio y la orilla de Barthelasse te dan el mismo paisaje desde otro ángulo.
+Si la terraza está cerrada, hay alternativas.
+
+| Mirador | Qué ves | Precio | Mejor luz |
+|---|---|---|---|
+| **Orilla de Barthelasse** | Puente, palacio y murallas juntos | Gratis | Última hora de la tarde |
+| **Puente Daladier** | La ciudad desde el agua | Gratis | Última hora de la tarde |
+| **Terraza del palacio** | Tejados, Ródano y Virgen dorada | Entrada del palacio | Con cielo limpio |
+| **Puente de Aviñón** | Murallas y río de cerca | 6 € | Mañana |
+| **Villeneuve-lès-Avignon** | Toda la silueta de la ciudad | Gratis | Anochecer |
 
 ---
 
@@ -114,7 +126,15 @@ Una iglesia gótica pequeña en una plaza pequeña, a un paso de las tiendas. Pa
 
 El Calvet ocupa un palacete del siglo XVIII con pintura, escultura y todo lo que un médico coleccionista quiso guardar. El Lapidario expone escultura antigua en una capilla de los jesuitas, en la Rue de la République: es el museo gratuito más fácil de visitar de paso.
 
-Cierran los lunes, con el mismo horario que el Petit Palais.
+¿Cuál de los museos gratuitos elegir?
+
+| Museo | Para ver | Tiempo |
+|---|---|---|
+| **Petit Palais** | Pintura italiana medieval y del primer Renacimiento | 1 h |
+| **Calvet** | Un palacete con un poco de todo | 45–60 min |
+| **Lapidario** | Escultura griega, romana y gala en una capilla barroca | 30–45 min |
+
+Los tres cierran los lunes y comparten horario de invierno y de verano.
 
 ---
 
@@ -149,6 +169,35 @@ Dedícale medio día. Mercado, los jueves por la mañana.
 
 ---
 
+## Qué lugares van contigo
+
+| Si te gusta | Empieza por | Después |
+|---|---|---|
+| **La historia** | El palacio, con guía | El fuerte y la Cartuja de Villeneuve |
+| **El arte** | Petit Palais | Los frescos de las capillas del palacio |
+| **La comida** | Les Halles antes de mediodía | Cena cerca de la calle de los Tintoreros |
+| **La fotografía** | Barthelasse al final del día | Calle de los Tintoreros por la mañana |
+| **Viajar con niños** | El puente y el carrusel | Contar Vírgenes en las esquinas |
+| **No gastar** | Murallas, catedral, mercado | Cualquier museo municipal |
+
+Una visitante pudo entrar en los archivos que se guardan en el palacio: dos kilómetros de estanterías en la primera capilla de Benedicto XII. Con la entrada normal no se ve, pero recuerda que el edificio sigue trabajando.
+
+---
+
+## Consejos prácticos
+
+1. **El sur por la mañana y el norte por la tarde.** Lo decide el mercado.
+2. **Ve a la catedral antes de las 12:00 o después de las 14:30.** Cierra a mediodía.
+3. **Pasa por el mercado en sábado** si te gusta cocinar: suele ser el día de las demostraciones.
+4. **Habla con los vendedores.** Un visitante aprendió más de ellos que de los carteles.
+5. **Rodea también el palacio.** La callejuela de atrás enseña lo altos que son los muros.
+6. **Guarda el Lapidario para un chaparrón.** Está en la calle principal y es gratis.
+7. **Haz la foto del puente desde la otra orilla.** Desde esta sale sobre todo la carretera.
+8. **Busca el Mont Ventoux un día de viento.** Es cuando el aire está más limpio.
+9. **Comprueba si el jardín está abierto antes de subir.** La [oficina de turismo](https://avignon-tourisme.com/) avisa de los cierres.
+
+---
+
 ## Errores que conviene evitar
 
 - **Ver solo el norte.** El sur es donde la ciudad se vuelve cercana.
@@ -174,6 +223,14 @@ No, pero puedes seguirlas por fuera y cruzar las puertas antiguas.
 
 **¿Qué ver cerca de Aviñón?**
 Villeneuve-lès-Avignon enfrente, Arlés en tren, y el Pont du Gard, Châteauneuf-du-Pape y el Luberon en coche o en excursión.
+
+---
+
+## ¿Por cuál empezar?
+
+Si solo puede ser uno, elige según el ánimo: el palacio para una mañana con energía, la calle de los Tintoreros para una tarde sin plan y la orilla del río para la última hora de luz.
+
+Para convertir la lista en un día, abre los [planes por horas](/how-to-visit-avignon/). Para los dos sitios de pago, mira [entradas y horarios](/palais-des-papes-tickets/). Y si te descubres delante de una fachada preguntándote quién la mandaría construir, justo para ese momento existe [nuestro paseo con audioguía](/avignon-self-guided-walking-tour/).
 
 ---
 

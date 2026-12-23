@@ -13,6 +13,8 @@ Die beiden berühmten Bauwerke stehen am Nordrand der Altstadt, und dort stehen 
 
 Draußen gibt es wenig brauchbare Erklärungen. Der [Audio-Rundgang](#audio) kommt an den meisten dieser Orte vorbei und erzählt für 9,99 €, was dort geschah. Hier folgt der praktische Teil.
 
+Diese Seite hilft beim Auswählen, nicht beim Abhaken. Zu jedem Ort finden Sie Preis, Schließtag, Zeitbedarf und einen Grund, hinzugehen oder es zu lassen. Zuerst kommen die Orte mit Eintritt, weil sie Planung brauchen, danach die kostenlosen, weil gerade sie oft in Erinnerung bleiben. Nach der Übersicht folgt eine nummerierte Karte.
+
 ---
 
 ## Alle Orte auf einen Blick
@@ -29,6 +31,8 @@ Draußen gibt es wenig brauchbare Erklärungen. Der [Audio-Rundgang](#audio) kom
 | **Musée Calvet, Musée Lapidaire** | Frei | Montag | Je 45 Min. |
 
 *Preise und Schließtage geprüft am 23. Dezember 2026.*
+
+<figure class="map"><img src="/img/map-avignon-1000.webp" srcset="/img/map-avignon-640.webp 640w, /img/map-avignon-1000.webp 1000w" sizes="(max-width:760px) 100vw, 720px" width="1000" height="920" loading="lazy" alt="Karte der Innenstadt von Avignon mit nummerierten Sehenswürdigkeiten"><figcaption>1 Papstpalast · 2 Pont d’Avignon · 3 Kathedrale und Rocher des Doms · 4 Petit Palais · 5 Place de l’Horloge · 6 Les Halles · 7 Rue des Teinturiers · 8 Musée Calvet · 9 Musée Lapidaire · A Bahnhof Avignon Centre · B Porte de l’Oulle (Bus 20) · C der Postkartenblick auf Barthelasse. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></figcaption></figure>
 
 ---
 
@@ -66,7 +70,15 @@ Ein Garten auf dem Felsen über dem Fluss, mit Enten, Schatten, einer Sonnenuhr 
 
 **Bauarbeiten:** Ein Teil ist seit 28. Februar 2026 wieder offen. Die zweite Phase ist von September 2026 bis Juni 2027 geplant und betrifft Rampen und Aussichtspunkt. Hunde sind nicht erlaubt.
 
-Ist die Terrasse gesperrt, zeigen Palastdach und Barthelasse-Ufer dieselbe Landschaft aus anderer Richtung.
+Ist die Terrasse gesperrt, gibt es Alternativen.
+
+| Aussichtspunkt | Was Sie sehen | Preis | Bestes Licht |
+|---|---|---|---|
+| **Ufer der Barthelasse** | Brücke, Palast und Mauer zusammen | Frei | Später Nachmittag |
+| **Pont Daladier** | Die Stadt vom Wasser aus | Frei | Später Nachmittag |
+| **Palastterrasse** | Dächer, Rhône, goldene Madonna | Palastticket | Bei klarer Sicht |
+| **Pont d'Avignon** | Mauer und Fluss aus der Nähe | 6 € | Morgen |
+| **Villeneuve-lès-Avignon** | Die ganze Silhouette der Stadt | Frei | Abend |
 
 ---
 
@@ -114,7 +126,15 @@ Eine kleine gotische Kirche an einem kleinen Platz, nur ein paar Schritte von de
 
 Das Calvet zeigt in einem Stadtpalais des 18. Jahrhunderts Gemälde, Skulpturen und alles, was ein sammelnder Arzt für aufhebenswert hielt. Das Lapidaire präsentiert antike Skulptur in einer ehemaligen Jesuitenkapelle an der Rue de la République und ist das freie Museum, in das man am leichtesten im Vorbeigehen kommt.
 
-Beide sind montags zu, die Zeiten entsprechen denen des Petit Palais.
+Welches freie Museum passt zu Ihnen?
+
+| Museum | Wofür | Zeit |
+|---|---|---|
+| **Petit Palais** | Italienische Malerei des Mittelalters und der Frührenaissance | 1 Std. |
+| **Calvet** | Ein Stadtpalais mit von allem etwas | 45–60 Min. |
+| **Lapidaire** | Griechische, römische und gallische Skulptur in einer Barockkapelle | 30–45 Min. |
+
+Alle drei sind montags geschlossen und haben dieselben Winter- und Sommerzeiten.
 
 ---
 
@@ -149,6 +169,35 @@ Planen Sie einen halben Tag ein. Markt ist donnerstagvormittags.
 
 ---
 
+## Welche Orte zu Ihnen passen
+
+| Sie mögen | Beginnen Sie mit | Danach |
+|---|---|---|
+| **Geschichte** | Papstpalast mit Führung | Festung und Kartause in Villeneuve |
+| **Kunst** | Petit Palais | Fresken in den Palastkapellen |
+| **Essen** | Les Halles vor Mittag | Abendessen nahe der Rue des Teinturiers |
+| **Fotografie** | Barthelasse am Ende des Tages | Rue des Teinturiers am Morgen |
+| **Reisen mit Kindern** | Brücke und Karussell | Madonnen zählen |
+| **Nichts ausgeben** | Mauer, Kathedrale, Markt | Ein städtisches Museum nach Wahl |
+
+Eine Besucherin durfte in die Archive, die im Palast untergebracht sind: zwei Kilometer Regale in der ersten Kapelle Benedikts XII. Mit dem normalen Ticket kommen Sie dort nicht hin, aber es zeigt, dass das Gebäude noch arbeitet.
+
+---
+
+## Praktische Tipps
+
+1. **Vormittags der Süden, nachmittags der Norden.** Das entscheidet der Markt für Sie.
+2. **Besuchen Sie die Kathedrale vor 12 oder nach 14:30 Uhr.** Über Mittag ist sie geschlossen.
+3. **Kommen Sie samstags in die Markthalle,** wenn Sie gern kochen: Dann gibt es in der Regel Vorführungen.
+4. **Reden Sie mit den Händlern.** Ein Besucher lernte von ihnen mehr als von den Schildern.
+5. **Gehen Sie auch um den Palast herum.** Die Gasse dahinter zeigt, wie hoch die Mauern sind.
+6. **Heben Sie sich das Lapidaire für einen Schauer auf.** Es liegt an der Hauptstraße und kostet nichts.
+7. **Fotografieren Sie die Brücke vom anderen Ufer.** Von dieser Seite haben Sie vor allem die Straße im Bild.
+8. **Suchen Sie den Mont Ventoux an einem windigen Tag.** Dann ist die Luft am klarsten.
+9. **Prüfen Sie vor dem Aufstieg, ob der Garten offen ist.** Die [Touristeninformation](https://avignon-tourisme.com/en/) meldet Sperrungen.
+
+---
+
 ## Fehler, die Sie vermeiden können
 
 - **Nur den Norden sehen.** Im Süden kommt man der Stadt näher.
@@ -174,6 +223,14 @@ Nein, aber außen entlang und durch die alten Tore.
 
 **Was gibt es in der Umgebung?**
 Villeneuve-lès-Avignon gegenüber, Arles mit dem Zug, den Pont du Gard, Châteauneuf-du-Pape und den Luberon mit Auto oder Tour.
+
+---
+
+## Womit anfangen?
+
+Wenn es nur ein Ort sein darf, entscheiden Sie nach Stimmung: der Palast für einen Vormittag mit Energie, die Rue des Teinturiers für einen Nachmittag ohne Plan, das Ufer für die letzte Stunde Licht.
+
+Aus der Liste wird mit den [Tagesplänen](/how-to-visit-avignon/) ein Tag. Für die beiden Orte mit Eintritt gibt es [Tickets und Öffnungszeiten](/palais-des-papes-tickets/). Und falls Sie vor einer Fassade stehen und sich fragen, wer das bloß bauen ließ: Genau für diesen Moment haben wir [unseren Audio-Rundgang](/avignon-self-guided-walking-tour/) gemacht.
 
 ---
 

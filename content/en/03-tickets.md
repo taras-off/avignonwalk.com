@@ -13,6 +13,8 @@ The two sites are run together, a few minutes apart, and the ticket choices are 
 
 A ticket gets you through the door, but it does not explain the city around it. For that there is our [audio guide to Avignon](#audio), €9.99 for the whole old town. It does not include entry to the palace or the bridge, and it does not cover the palace rooms.
 
+Below you will find the prices, the opening hours for the whole of 2027, a table that shows when the City Pass pays off, and an honest answer to whether the bridge deserves your money. There is also a warning for families with pushchairs, because the information given at the desk has not always been right. Prices are the official ones, and we give the date we checked them.
+
 ---
 
 ## Prices at a glance
@@ -95,6 +97,39 @@ If an old blog post tells you to pick up a tablet at the entrance, it describes 
 
 ---
 
+## Two hours in the palace: where to spend them
+
+Twenty-five rooms sound like a lot. Some take a minute. Others are the reason you bought the ticket.
+
+| Part of the visit | Time | Why |
+|---|---|---|
+| **The great halls** | 20–25 min | The scale of a court that fed hundreds |
+| **Chapels of Saint-Martial and Saint-Jean** | 20 min | Frescoes by Matteo Giovannetti |
+| **Pope's bedroom and Stag Room** | 20 min | Painted birds, vines and hunting scenes |
+| **Great Chapel** | 10–15 min | A church inside a palace |
+| **Roof terrace** | 15 min | Roofs, river and the gilded Virgin |
+| **Gardens** | 15 min | Included in the ticket and often forgotten |
+
+*These are our suggestions for dividing two hours, not official visiting times.*
+
+One thing surprised us while we checked the prices for this page: the most crowded line of the pass brochure, the museums, is the part you never have to pay for. The [tourist office](https://avignon-tourisme.com/en/) lists the free museums separately. UNESCO's own [description of the site](https://whc.unesco.org/en/list/228) is a good short read before you go in.
+
+---
+
+## Practical tips for the visit
+
+1. **Book the first or last sensible slot.** At opening time, or two and a half hours before closing.
+2. **Download an offline language pack for your translation app.** One family lost its connection inside and could not read the French labels.
+3. **Keep the lift button pressed at the bridge.** It is an open platform and stops when you let go.
+4. **Go down to the chapel on the bridge.** The steps are easy to miss.
+5. **Bring a sweater, even in May.** The building is not heated.
+6. **Don't count on buying lunch when you come out at two.** Eat first or use the market.
+7. **Check the exhibition.** The current one, by Macha Makeïeff, runs until 3 January 2027.
+8. **Use the second day.** The combined ticket still works tomorrow, so leave the bridge for the morning.
+9. **Look for the stairs-free way up to the cathedral** if you have a pushchair or tired legs. One family looked for it with a heavy pushchair and recommends asking.
+
+---
+
 ## Mistakes to avoid
 
 - **Buying two single tickets.** You pay €22 instead of €19.50.
@@ -126,6 +161,20 @@ The palace offers the free web app Les Clefs du Palais. The bridge ticket includ
 
 **Can I leave my luggage?**
 The palace has a cloakroom and the bridge has staffed left luggage for visitors. For large suitcases use a locker in town.
+
+**Can I visit only the palace gardens?**
+The standard palace ticket includes them. We did not find a separate garden ticket on the official price list in December 2026.
+
+**Which is better value, the palace or the bridge?**
+Per euro, the palace: two hours for €16. The bridge is short, but as a €3.50 add-on it is hard to argue with.
+
+---
+
+## Once you have the ticket
+
+The ticket is the easy part. What makes the visit is arriving with two free hours, something in your stomach and a rough idea of who lived here. Do that, and even the empty rooms start to fill up.
+
+Fit the visit into the day with our [hour-by-hour plans](/how-to-visit-avignon/), or see [what else to visit](/things-to-see-in-avignon/) once you are outside again. The popes left traces all over town, and [the audio walk](/avignon-self-guided-walking-tour/) picks them up from the city walls onwards.
 
 ---
 

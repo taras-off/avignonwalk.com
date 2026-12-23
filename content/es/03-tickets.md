@@ -7,11 +7,13 @@ h1: "Palacio de los Papas y puente de Aviñón: entradas, precios y horarios"
 
 # Palacio de los Papas y puente de Aviñón: entradas, precios y horarios
 
-**En resumen:** El Palacio de los Papas con sus jardines cuesta 16 €, el puente de Aviñón 6 € y la entrada conjunta 19,50 €. Los menores de 10 años no pagan. Ambos abren todos los días del año; la última entrada es una hora antes del cierre en el palacio y 30 minutos antes en el puente. Para una primera visita, compra la conjunta por internet.
+**En resumen:** El Palacio de los Papas con sus jardines cuesta 16 €, el puente de Aviñón 6 € y la entrada conjunta 19,50 €. Menores de 10, gratis. Ambos abren todos los días del año; la última entrada es una hora antes del cierre en el palacio y 30 minutos antes en el puente. Para una primera visita, compra la conjunta por internet.
 
 Los dos monumentos se gestionan juntos y están a pocos minutos. Elegir entrada es fácil. La duda real es si compensa un pase, y a menudo no: abajo tienes las cuentas.
 
 La entrada te abre la puerta, pero no te explica la ciudad de alrededor. Para eso está nuestra [audioguía de Aviñón](#audio), 9,99 € por todo el casco antiguo. No incluye el acceso al palacio ni al puente, y no comenta las salas.
+
+Aquí tienes los precios, los horarios de todo 2027, una tabla que muestra cuándo compensa el City Pass y una opinión sincera sobre si el puente merece tu dinero. Hay además un aviso para familias con carrito, porque la información que dan en taquilla no siempre ha sido correcta. Los precios son los oficiales y llevan fecha de comprobación.
 
 ---
 
@@ -95,6 +97,39 @@ Si un artículo antiguo habla de una tableta en la entrada, se refiere al sistem
 
 ---
 
+## Dos horas en el palacio: en qué gastarlas
+
+Veinticinco salas parecen muchas. Unas se ven en un minuto y otras justifican la entrada.
+
+| Parte de la visita | Tiempo | Por qué |
+|---|---|---|
+| **Los grandes salones** | 20–25 min | La escala de una corte de cientos de personas |
+| **Capillas de San Marcial y San Juan** | 20 min | Frescos de Matteo Giovannetti |
+| **Dormitorio del papa y cámara del Ciervo** | 20 min | Pájaros, vides y escenas de caza pintadas |
+| **Gran Capilla** | 10–15 min | Una iglesia dentro de un palacio |
+| **Terraza** | 15 min | Tejados, río y la Virgen dorada |
+| **Jardines** | 15 min | Van incluidos y casi todos los olvidan |
+
+*Es nuestra forma de repartir dos horas, no una duración oficial.*
+
+Algo nos sorprendió al revisar los precios: la parte más larga del folleto del pase, los museos, es justo la que nunca hay que pagar. La [oficina de turismo](https://avignon-tourisme.com/) también los presenta aparte. Antes de entrar, la [ficha de la UNESCO](https://whc.unesco.org/es/list/228) es una buena lectura breve.
+
+---
+
+## Consejos prácticos para la visita
+
+1. **Entra al abrir, o dos horas y media antes del cierre.**
+2. **Descarga el francés sin conexión en tu traductor.** Una familia se quedó sin datos dentro y no pudo leer los carteles.
+3. **En el puente, mantén pulsado el botón del ascensor.** Es una plataforma abierta y se para si lo sueltas.
+4. **Baja a la capilla del puente.** Los escalones pasan desapercibidos.
+5. **Lleva un jersey, incluso en mayo.** El edificio no tiene calefacción.
+6. **No cuentes con comer al salir a las dos.** Come antes.
+7. **Mira qué exposición hay.** La de Macha Makeïeff dura hasta el 3 de enero de 2027.
+8. **Aprovecha el segundo día.** La entrada conjunta sigue valiendo mañana: deja el puente para la mañana.
+9. **Pregunta por la subida sin escaleras a la catedral** si vas con carrito. Una familia cargada lo recomienda.
+
+---
+
 ## Errores que conviene evitar
 
 - **Comprar dos entradas sueltas.** Pagas 22 € en vez de 19,50 €.
@@ -126,6 +161,17 @@ El palacio tiene su guía web gratuita, también en español, y la entrada del p
 
 **¿Puedo dejar el equipaje?**
 Hay guardarropa en el palacio y consigna vigilada en el puente para los visitantes. Para maletas grandes, usa una consigna del centro.
+
+**Si solo elijo uno, ¿palacio o puente?**
+El palacio: dos horas de visita por 16 €. El puente es corto, pero por 3,50 € más con la entrada conjunta cuesta decir que no.
+
+---
+
+## Con la entrada en la mano
+
+Lo fácil ya está hecho. Lo que cambia la visita es llegar con dos horas libres, algo en el estómago y una idea de quién vivía ahí. Entonces hasta las salas vacías empiezan a llenarse.
+
+Encaja la visita en el día con nuestros [planes por horas](/how-to-visit-avignon/) o mira [qué ver después](/things-to-see-in-avignon/). Los papas dejaron huellas por toda la ciudad, y el [paseo con audioguía](/avignon-self-guided-walking-tour/) las sigue desde las murallas.
 
 ---
 

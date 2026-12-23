@@ -13,6 +13,8 @@ Beide Sehenswürdigkeiten gehören organisatorisch zusammen und liegen wenige Mi
 
 Ein Ticket öffnet die Tür, erklärt aber nicht die Stadt drumherum. Dafür gibt es unseren [Audioguide für Avignon](#audio), 9,99 € für die ganze Altstadt. Eintritte sind nicht enthalten, und die Räume des Palastes behandelt er nicht.
 
+Hier finden Sie die Preise, die Öffnungszeiten für das ganze Jahr 2027, eine Tabelle, die zeigt, wann sich der City Pass rechnet, und eine ehrliche Antwort zur Brücke. Dazu kommt eine Warnung für Familien mit Kinderwagen, denn die Auskunft an der Kasse stimmte nicht immer. Alle Preise sind die offiziellen, mit Datum der Prüfung.
+
 ---
 
 ## Preise auf einen Blick
@@ -95,6 +97,39 @@ Wenn ein älterer Artikel von einem Tablet am Eingang spricht, meint er das frü
 
 ---
 
+## Zwei Stunden im Palast: Wofür Sie sie nutzen
+
+25 Räume klingen nach viel. Manche brauchen eine Minute, andere sind der Grund für das Ticket.
+
+| Teil des Besuchs | Zeit | Warum |
+|---|---|---|
+| **Die großen Säle** | 20–25 Min. | Das Ausmaß eines Hofes mit Hunderten Menschen |
+| **Kapellen Saint-Martial und Saint-Jean** | 20 Min. | Fresken von Matteo Giovannetti |
+| **Papstzimmer und Hirschzimmer** | 20 Min. | Gemalte Vögel, Reben und Jagdszenen |
+| **Große Kapelle** | 10–15 Min. | Eine Kirche in einem Palast |
+| **Dachterrasse** | 15 Min. | Dächer, Fluss und die goldene Madonna |
+| **Gärten** | 15 Min. | Im Ticket enthalten und oft vergessen |
+
+*So würden wir zwei Stunden aufteilen. Offizielle Zeiten sind das nicht.*
+
+Beim Prüfen der Preise hat uns eins überrascht: Der längste Teil des Pass-Prospekts, die Museen, ist genau der, für den Sie nie zahlen müssen. Die [Touristeninformation](https://avignon-tourisme.com/en/) führt sie auch getrennt auf. Vor dem Besuch lohnt sich die kurze [Beschreibung der UNESCO](https://whc.unesco.org/en/list/228).
+
+---
+
+## Praktische Tipps für den Besuch
+
+1. **Kommen Sie zur Öffnung oder zweieinhalb Stunden vor Schließung.**
+2. **Laden Sie Französisch offline in Ihre Übersetzungs-App.** Eine Familie hatte drinnen kein Netz und konnte die Tafeln nicht lesen.
+3. **Halten Sie im Brückenaufzug den Knopf gedrückt.** Die offene Plattform stoppt, sobald Sie loslassen.
+4. **Gehen Sie in die Brückenkapelle hinunter.** Die Stufen übersieht man leicht.
+5. **Nehmen Sie auch im Mai einen Pullover mit.** Das Gebäude ist nicht beheizt.
+6. **Rechnen Sie nicht mit einem Mittagessen um zwei.** Essen Sie vorher.
+7. **Prüfen Sie die aktuelle Ausstellung.** Die von Macha Makeïeff läuft bis 3. Januar 2027.
+8. **Nutzen Sie den zweiten Tag.** Das Kombiticket gilt auch morgen noch, heben Sie die Brücke für den Vormittag auf.
+9. **Fragen Sie nach dem treppenfreien Weg zur Kathedrale,** wenn Sie einen Kinderwagen dabeihaben. Das rät eine Familie, die schwer zu tragen hatte.
+
+---
+
 ## Fehler, die Sie vermeiden können
 
 - **Zwei Einzeltickets kaufen.** 22 € statt 19,50 €.
@@ -126,6 +161,17 @@ Der Palast bietet seine kostenlose Web-App auch auf Deutsch, das Brückenticket 
 
 **Kann ich Gepäck abgeben?**
 Im Palast gibt es eine Garderobe, an der Brücke eine beaufsichtigte Aufbewahrung für Besucher. Für große Koffer nehmen Sie ein Schließfach in der Stadt.
+
+**Palast oder Brücke, wenn ich nur eins wähle?**
+Der Palast: zwei Stunden Besuch für 16 €. Die Brücke ist kurz, doch für 3,50 € Aufpreis im Kombiticket sagt man schwer Nein.
+
+---
+
+## Wenn Sie das Ticket haben
+
+Das Einfachste ist geschafft. Gut wird der Besuch, wenn Sie zwei freie Stunden mitbringen, etwas gegessen haben und ungefähr wissen, wer hier wohnte. Dann füllen sich sogar die leeren Räume.
+
+Planen Sie den Besuch mit unseren [Tagesplänen](/how-to-visit-avignon/) ein oder sehen Sie, [was es danach zu entdecken gibt](/things-to-see-in-avignon/). Die Päpste haben überall in der Stadt Spuren hinterlassen, und der [Audio-Rundgang](/avignon-self-guided-walking-tour/) folgt ihnen von der Mauer an.
 
 ---
 

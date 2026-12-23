@@ -13,6 +13,8 @@ Nach Avignon kommt man leicht, nur die letzten sechs Kilometer haben ihre Tücke
 
 Kommen Sie in Centre an, beginnt die Altstadt auf der anderen Straßenseite. Dort startet auch unser [Audio-Rundgang durch Avignon](#audio): Die erste Station liegt an der Mauer, zwei Minuten vom Bahnsteig.
 
+Egal ob Sie mit Zug, Auto, Rad oder Schiff kommen: Hier finden Sie Fahrzeiten, den Unterschied zwischen den beiden Bahnhöfen, die letzten Abfahrten am Abend, die Parkpreise je nach Saison und Möglichkeiten für den Koffer. Fahrpläne und Preise haben wir am 23. Dezember 2026 bei [Orizo](https://www.orizo.fr/) und der [Touristeninformation](https://avignon-tourisme.com/en/) geprüft.
+
 ---
 
 ## Fahrzeiten nach Avignon
@@ -74,7 +76,7 @@ Im Juli und August sind die Tiefgaragen teurer: am Palast 3,20 € pro Stunde un
 
 **Sonntags** fährt kein regulärer Pendelbus ab Piot. Gehen Sie über den Pont Daladier, dann bekommen Sie den schönsten Stadtblick dazu. **Höhe:** 1,90 m in den Tiefgaragen, also nichts für Transporter und Dachboxen.
 
-Auf der Straße innerhalb der Mauern kostet Parken montags bis samstags von 9 bis 19 Uhr, höchstens vier Stunden lang. Ein Fahrer, der gegen 8 Uhr kam, fand sofort einen Platz.
+Auf der Straße innerhalb der Mauern kostet Parken montags bis samstags von 9 bis 19 Uhr, höchstens vier Stunden lang. Wenn Sie zum Flohmarkt in Villeneuve auf der anderen Flussseite fahren, kommen Sie früh: Eine Besucherin fand gegen 8 Uhr noch einen guten Platz.
 
 Während des Festivals sind Tore und Straßen der Altstadt von 12 bis 2 Uhr nachts gesperrt.
 
@@ -113,6 +115,60 @@ Einen Rollkoffer zieht man nur einmal über das Pflaster zum Palastplatz.
 
 ---
 
+## Spät, früh oder am Sonntag ankommen
+
+Am TGV-Bahnhof ist fast jedes Problem eine Frage der Uhrzeit. Beim Durchgehen der Fahrpläne für diese Seite fiel uns auf, dass Bus 10 sonntags überhaupt nicht fährt. Das weiß man besser, bevor man auf dem Bahnsteig steht.
+
+| Sie kommen an | Am besten | Sonst |
+|---|---|---|
+| **Werktags tagsüber** | Was zuerst fährt: Zug, Bus 20 oder 10 | Taxi |
+| **Samstag** | Bus 20 oder Zug | Bus 10, etwa alle 50 Minuten |
+| **Sonntag** | Bus 20 oder Zug | Taxi |
+| **Nach 20 Uhr** | Pendelzug | Taxi |
+| **Nach etwa 22 Uhr** | Vorbestelltes Taxi | Hotel am TGV-Bahnhof |
+| **1. Mai** | Zug oder Taxi | Bus 20 fährt nicht |
+
+---
+
+## Was das letzte Stück zu zweit kostet
+
+| Weg in die Stadt | Zwei Erwachsene, einfach |
+|---|---|
+| **Bus 10 oder 20** | 2,80 € |
+| **Pendelzug** | Etwa 6,60 € |
+| **P+R Italiens oder Piot mit Pendelbus** | Frei |
+| **Parkhaus am Palast, drei Stunden** | 7,20 €, im Juli und August 8,40 € |
+
+Hin und zurück mit dem Bus sind es zu zweit 5,60 €. Fahren Sie am selben Tag öfter, kosten zwei 24-Stunden-Tickets 7 €.
+
+---
+
+## Zug oder Auto?
+
+| | Zug | Auto |
+|---|---|---|
+| **Nur für Avignon** | Besser, alles geht zu Fuß | Eine Last, für die Sie Parkgebühr zahlen |
+| **Für Arles, Marseille, Nîmes** | Gute Regionalzüge | Ähnliche Zeit, dazu Parken |
+| **Für Luberon und Lavendel** | Ohne Tour schwierig | Die größte Freiheit |
+| **Während des Festivals** | Deutlich besser | Tore von 12 bis 2 Uhr nachts zu |
+
+Ein guter Kompromiss: mit dem Zug kommen, Avignon zu Fuß ansehen und erst für den Tag, an dem Sie in die Dörfer fahren, ein Auto mieten.
+
+---
+
+## Praktische Tipps für die Anreise
+
+1. **Planen Sie bei Bus 20 Puffer ein.** Die Reisende, die ihn empfiehlt, warnt auch vor Verspätungen.
+2. **Nehmen Sie ab drei Fahrten das 24-Stunden-Ticket.** Es kostet 3,50 €.
+3. **Halten Sie auf dem Pont Daladier die Kamera bereit.** Schöner kommt man kostenlos nicht an.
+4. **Merken Sie sich Ihren Stellplatz.** Italiens hat 1.600 Plätze, und alle sehen gleich aus.
+5. **Speichern Sie Fahrkarten offline.**
+6. **Messen Sie die Dachbox vor der Abreise.** In der Tiefgarage gilt 1,90 m.
+7. **Nutzen Sie zum Abendessen den Abendtarif:** 2 € von 19 bis 1 Uhr, außer im Juli und August.
+8. **Geben Sie zuerst das Gepäck ab.** Die Schließfächer liegen auf dem Weg vom Bahnhof Centre zur Hauptstraße.
+
+---
+
 ## Fehler, die Sie vermeiden können
 
 - **Ein Hotel „am Bahnhof“ buchen, ohne zu prüfen, an welchem.**
@@ -141,6 +197,17 @@ Ja, etwa 15 Minuten ab Avignon Centre über Cours Jean Jaurès und Rue de la Ré
 
 **Gibt es einen Direktzug von Paris nach Avignon?**
 Ja, er braucht etwa 2 Std. 40 und hält meist in Avignon TGV.
+
+**Bis wann komme ich vom TGV-Bahnhof ins Zentrum?**
+Der letzte Pendelzug fährt je nach Tag zwischen etwa 21:45 und 22:15 Uhr. Bus 20 endet gegen 20 Uhr. Für später bestellen Sie ein Taxi vor.
+
+---
+
+## Fast geschafft
+
+Für die Anreise nach Avignon müssen Sie nur eine Entscheidung treffen: welcher Bahnhof. Danach geht alles zu Fuß, und ein schöneres Ortsschild als diese Stadtmauer hat kaum jemand gebaut.
+
+Sehen Sie vor der Reise nach den [Öffnungszeiten des Palastes](/palais-des-papes-tickets/), damit sie zum Zug passen, und wählen Sie einen [Plan für einen oder zwei Tage](/how-to-visit-avignon/). Kommen Sie in Centre an und haben eine Stunde übrig, beginnen Sie dort gleich mit dem [Audio-Rundgang](/avignon-self-guided-walking-tour/): Die erste Geschichte handelt von der Mauer, vor der Sie stehen.
 
 ---
 

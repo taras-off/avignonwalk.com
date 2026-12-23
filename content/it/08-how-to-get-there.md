@@ -13,6 +13,8 @@ Arrivare ad Avignone è facile, gli ultimi sei chilometri un po' meno. Due stazi
 
 Se arrivi a Centre, il centro storico comincia dall'altra parte della strada, e così la nostra [passeggiata con audioguida ad Avignone](#audio): la prima tappa è alle mura, a due minuti dal binario.
 
+Vale per chi arriva in treno, in auto, in bici o in crociera. Trovi i tempi di viaggio, la differenza tra le due stazioni, le ultime corse della sera, quanto costa parcheggiare secondo la stagione e dove lasciare la valigia. Orari e tariffe controllati con [Orizo](https://www.orizo.fr/) e l'[ufficio turistico](https://avignon-tourisme.com/en/) il 23 dicembre 2026.
+
 ---
 
 ## Tempi di viaggio
@@ -74,7 +76,7 @@ A luglio e agosto i sotterranei costano di più: al palazzo 3,20 € l'ora e 26,
 
 **La domenica** non c'è navetta regolare per Piot. Attraversa a piedi il ponte Daladier e avrai anche la vista migliore sulla città. **Altezza massima:** 1,90 m nei sotterranei, quindi niente furgoni né box da tetto.
 
-In strada, dentro le mura, si paga dalle 9:00 alle 19:00 dal lunedì al sabato, per quattro ore al massimo. Un automobilista arrivato verso le 8:00 ha parcheggiato senza girare a vuoto.
+In strada, dentro le mura, si paga dalle 9:00 alle 19:00 dal lunedì al sabato, per quattro ore al massimo. Se vai in auto al mercatino delle pulci di Villeneuve, oltre il fiume, muoviti presto: una visitatrice arrivata verso le 8:00 ha trovato ancora un buon posto.
 
 Durante il festival, porte e strade del centro sono chiuse alle auto dalle 12:00 alle 2:00.
 
@@ -113,6 +115,60 @@ Trascinare un trolley sui ciottoli fino alla piazza del palazzo si fa una volta 
 
 ---
 
+## Se arrivi tardi, presto o di domenica
+
+Alla stazione TGV quasi tutti i problemi sono questione di orologio. Rivedendo gli orari per questa pagina ci siamo accorti che l'autobus 10 la domenica non passa affatto. Meglio saperlo prima di essere sul binario.
+
+| Arrivi | La scelta migliore | Altrimenti |
+|---|---|---|
+| **Giorno feriale, di giorno** | Il primo che parte: treno, 20 o 10 | Taxi |
+| **Sabato** | Autobus 20 o treno | Autobus 10, circa ogni 50 minuti |
+| **Domenica** | Autobus 20 o treno | Taxi |
+| **Dopo le 20:00** | Treno navetta | Taxi |
+| **Dopo le 22:00 circa** | Taxi prenotato | Un hotel vicino alla TGV |
+| **1° maggio** | Treno o taxi | Il 20 non passa |
+
+---
+
+## Quanto costa l'ultimo tratto in due
+
+| Per entrare in città | Due adulti, sola andata |
+|---|---|
+| **Autobus 10 o 20** | 2,80 € |
+| **Treno navetta** | Circa 6,60 € |
+| **P+R Italiens o Piot con navetta** | Gratis |
+| **Parcheggio del palazzo, tre ore** | 7,20 €, o 8,40 € a luglio e agosto |
+
+Andata e ritorno in autobus costano 5,60 € in due. Se quel giorno prendi altri autobus, due biglietti da 24 ore costano 7 €.
+
+---
+
+## Treno o auto?
+
+| | Treno | Auto |
+|---|---|---|
+| **Solo per Avignone** | Meglio: vai ovunque a piedi | Un peso che paghi per parcheggiare |
+| **Per Arles, Marsiglia, Nîmes** | Buoni regionali | Tempi simili, più il parcheggio |
+| **Per il Luberon e la lavanda** | Difficile senza gita | La massima libertà |
+| **Durante il festival** | Molto meglio | Porte chiuse dalle 12:00 alle 2:00 |
+
+Un buon compromesso: vieni in treno, gira Avignone a piedi e noleggia l'auto solo il giorno in cui parti per i villaggi.
+
+---
+
+## Consigli pratici per il viaggio
+
+1. **Con l'autobus 20 tieni un margine.** La viaggiatrice che lo consiglia avverte che può essere in ritardo.
+2. **Prendi il biglietto da 24 ore** dalle tre corse in su. Costa 3,50 €.
+3. **Tieni pronta la macchina fotografica sul ponte Daladier.** È il più bell'arrivo gratuito.
+4. **Segnati dove hai parcheggiato.** Italiens ha 1.600 posti e sono tutti uguali.
+5. **Salva i biglietti offline.**
+6. **Misura il box da tetto prima di partire.** Nei sotterranei vale 1,90 m.
+7. **Se vieni solo a cena, usa la tariffa serale:** 2 € dalle 19:00 all'1:00, tranne luglio e agosto.
+8. **Lascia prima i bagagli.** Gli armadietti sono sulla strada tra la stazione Centre e la via principale.
+
+---
+
 ## Errori da evitare
 
 - **Prenotare un hotel «alla stazione» senza controllare quale.**
@@ -141,6 +197,17 @@ Sì, circa 15 minuti da Avignon Centre lungo Cours Jean Jaurès e Rue de la Rép
 
 **C'è un treno diretto da Parigi?**
 Sì, circa 2 h 40, quasi sempre fino ad Avignon TGV.
+
+**Fino a che ora si arriva in centro dalla stazione TGV?**
+L'ultima navetta parte tra le 21:45 e le 22:15 circa, secondo il giorno. L'autobus 20 finisce verso le 20:00. Più tardi, prenota un taxi.
+
+---
+
+## Ci sei quasi
+
+Per arrivare ad Avignone devi decidere una cosa sola: quale stazione. Dopo, tutto si fa a piedi, e poche città hanno un cartello di benvenuto come queste mura.
+
+Prima di partire guarda gli [orari del palazzo](/palais-des-papes-tickets/), così si accordano con il treno, e scegli un [programma di uno o due giorni](/how-to-visit-avignon/). Se arrivi a Centre con un'ora libera, comincia subito [la passeggiata con audioguida](/avignon-self-guided-walking-tour/): la prima storia parla delle mura che hai davanti.
 
 ---
 

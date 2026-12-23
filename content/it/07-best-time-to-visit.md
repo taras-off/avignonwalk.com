@@ -7,11 +7,13 @@ h1: "Quando visitare Avignone: mese per mese e ora per ora"
 
 # Quando visitare Avignone: mese per mese e ora per ora
 
-**In breve:** Maggio, giugno, settembre e l'inizio di ottobre vanno bene quasi per tutti: clima mite, orari lunghi al palazzo e spazio per camminare. Luglio è del festival, dal 3 al 24 luglio 2027, e spesso supera i 31 °C. Da novembre a febbraio fa freddo ed è tranquillo, ma il palazzo apre ogni giorno. In qualunque mese la calma è prima delle 10:00.
+**In breve:** Maggio, giugno, settembre e l'inizio di ottobre vanno bene quasi per tutti: clima mite e orari lunghi al palazzo. Luglio è del festival, dal 3 al 24 luglio 2027, e spesso supera i 31 °C. Da novembre a febbraio fa freddo ed è tranquillo, ma il palazzo apre ogni giorno. In qualunque mese la calma è prima delle 10:00.
 
 Per Avignone non esistono mesi sbagliati, solo brutte sorprese. C'è chi capita in pieno festival senza sapere che esista, e chi a gennaio fa la valigia per il Sud e incontra il maestrale.
 
 La pietra è bella in ogni stagione. Con la [passeggiata in audio](#audio) scegli anche l'ora, che a luglio conta più del mese.
+
+Questa pagina ti aiuta a scegliere un mese, e poi un'ora. Trovi il clima, l'affluenza, le date del festival 2027, la verità sulla lavanda e cosa chiude d'inverno. Abbiamo verificato le date con gli organizzatori e gli orari con i monumenti stessi, e lo diciamo quando nessuno ha numeri affidabili.
 
 ---
 
@@ -106,6 +108,61 @@ Un viaggiatore capitato per caso a Millévin ha trovato una sfilata di vignaioli
 
 ---
 
+## Quale giorno della settimana?
+
+Si parla sempre del mese, ma il giorno cambia più di quanto sembri.
+
+| Giorno | A favore | Contro |
+|---|---|---|
+| **Lunedì** | Palazzo e ponte aperti, vicoli tranquilli | Musei, cattedrale e Les Halles chiusi |
+| **Martedì–mercoledì** | Tutto aperto | Niente di serio |
+| **Giovedì** | Mercato mattutino a Villeneuve | – |
+| **Sabato** | Mercato in Place des Carmes, 8:00–13:00 | Vie dei negozi affollate |
+| **Domenica** | Musei e Les Halles aperti | Meno autobus, alcuni negozi chiusi |
+
+Se puoi scegliere, vieni di martedì o di giovedì.
+
+---
+
+## Cosa mettere in valigia
+
+| Stagione | Porta | Perché |
+|---|---|---|
+| **Inverno** | Berretto, sciarpa, calze pesanti | Vento fuori e palazzo senza riscaldamento |
+| **Primavera** | Più strati e una giacca a vento | Piazza al sole e ponte ventoso la stessa mattina |
+| **Estate** | Cappello, borraccia, ombrello piccolo, repellente | Caldo, acquazzoni, zanzare nei cortili |
+| **Autunno** | Giacca leggera, scarpe che reggano l'acqua | Le piogge di ottobre |
+
+---
+
+## Cosa prenotare, e quando
+
+| Cosa | A luglio | Il resto dell'anno |
+|---|---|---|
+| **Hotel dentro le mura** | Vari mesi prima | Qualche settimana; prima per Pasqua e i ponti |
+| **Biglietti del festival** | All'apertura delle vendite, dopo il programma di aprile | – |
+| **Palazzo** | Online, prima di partire | Online in stagione, il giorno stesso d'inverno |
+| **TGV** | Il prima possibile | Due o tre settimane prima |
+| **Gita per lavanda o vino** | Una settimana o più | Qualche giorno |
+
+Questi tempi sono un nostro consiglio. Per il festival valgono le date di [festival-avignon.com](https://festival-avignon.com/en) e del [sito dell'Off](https://www.festivaloffavignon.com/).
+
+---
+
+## Consigli pratici per stagione
+
+1. **D'estate, fai la siesta.** Un viaggiatore ha rinunciato a camminare al sole con 35 °C ed è uscito di nuovo la sera.
+2. **A luglio siediti vicino alla porta** nei teatri piccoli. In certe sale fa caldissimo.
+3. **Prova uno spettacolo in un'altra lingua.** Diversi hanno sopratitoli in francese e inglese.
+4. **D'inverno chiedi come si scalda l'appartamento.** Un condizionatore non è un termosifone.
+5. **In primavera, in campeggio, prendi una piazzola al sole.** L'ombra che tutti vogliono ad agosto ad aprile è fredda.
+6. **Passa il terzo giovedì di novembre** per il vino novello e i vignaioli in costume.
+7. **In bici parti contro il maestrale.** Al ritorno ti spinge.
+8. **Ricorda il cambio dell'ora.** A fine ottobre fa buio verso le 17:30.
+9. **Al festival vai in treno.** Da mezzogiorno le porte sono chiuse alle auto.
+
+---
+
 ## Errori da evitare
 
 - **Prenotare a luglio senza guardare le date del festival.** Salgono i prezzi e il rumore.
@@ -133,6 +190,17 @@ Le massime medie di luglio sono sui 31–32 °C, con giornate oltre i 35 °C.
 
 **Il Rocher des Doms è aperto d'inverno?**
 Sì, con orario ridotto. Nel 2026-2027 una parte è chiusa anche per lavori.
+
+**Quando fiorisce la lavanda vicino ad Avignone?**
+Punta a metà luglio. Dipende da altitudine e tempo, e ai primi di giugno è troppo presto.
+
+---
+
+## Scegli la tua settimana
+
+Ancora indeciso? Prendi la seconda metà di maggio o metà settembre e smetti di leggere. Avrai serate tiepide, orari lunghi al palazzo e un tavolo all'aperto.
+
+Poi le cose pratiche: [treni e parcheggi](/how-to-get-to-avignon/), [biglietti](/palais-des-papes-tickets/) e un [programma per la giornata](/how-to-visit-avignon/). In qualunque mese, tieniti una mattina prestissimo. A quell'ora Avignone è di chi è sveglio, e la [passeggiata con audioguida](/avignon-self-guided-walking-tour/) dà il meglio.
 
 ---
 

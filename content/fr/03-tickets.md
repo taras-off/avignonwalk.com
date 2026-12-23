@@ -13,6 +13,8 @@ Les deux monuments sont gérés ensemble et se trouvent à quelques minutes l’
 
 Un billet ouvre une porte, il n’explique pas la ville autour. Pour cela, il y a notre [audioguide d’Avignon](#audio), 9,99 € pour toute la vieille ville. Il ne comprend ni l’entrée du palais ni celle du pont, et ne commente pas les salles.
 
+Vous trouverez ci-dessous les tarifs, les horaires pour toute l’année 2027, un tableau qui montre quand le City Pass devient rentable et un avis franc sur le pont. Il y a aussi un avertissement pour les familles avec poussette, car l’information donnée au guichet n’a pas toujours été la bonne. Les prix sont officiels, avec la date de vérification.
+
 ---
 
 ## Les tarifs
@@ -95,6 +97,39 @@ Un vieil article vous parle d’une tablette remise à l’entrée ? C’est l�
 
 ---
 
+## Deux heures au palais : où les passer
+
+Vingt-cinq salles, cela paraît beaucoup. Certaines se voient en une minute, d’autres justifient le billet.
+
+| Partie de la visite | Temps | Pourquoi |
+|---|---|---|
+| **Les grandes salles** | 20–25 min | L’échelle d’une cour de plusieurs centaines de personnes |
+| **Chapelles Saint-Martial et Saint-Jean** | 20 min | Les fresques de Matteo Giovannetti |
+| **Chambre du pape et chambre du Cerf** | 20 min | Oiseaux, vignes et scènes de chasse peints |
+| **Grande Chapelle** | 10–15 min | Une église dans un palais |
+| **Terrasse** | 15 min | Les toits, le fleuve, la Vierge dorée |
+| **Jardins** | 15 min | Compris dans le billet et souvent oubliés |
+
+*C’est notre façon de répartir deux heures, pas une durée officielle.*
+
+Une chose nous a surpris en vérifiant les tarifs : la partie la plus fournie de la brochure du pass, les musées, est justement celle que l’on ne paie jamais. L'[office de tourisme](https://avignon-tourisme.com/) les présente aussi séparément. Avant d’entrer, la [fiche de l’UNESCO](https://whc.unesco.org/fr/list/228) est une bonne lecture courte.
+
+---
+
+## Conseils pratiques pour la visite
+
+1. **Entrez à l’ouverture, ou deux heures et demie avant la fermeture.**
+2. **Téléchargez les langues hors ligne** si vous voyagez avec des non-francophones : sans réseau, la traduction s’arrête.
+3. **Au pont, gardez le doigt sur le bouton de l’ascenseur.** La plateforme est ouverte et s’arrête dès que vous lâchez.
+4. **Descendez dans la chapelle du pont.** Les marches se remarquent à peine.
+5. **Prenez un pull, même en mai.** Le bâtiment n’est pas chauffé.
+6. **Ne comptez pas déjeuner en sortant à deux heures.** Mangez avant.
+7. **Regardez l’exposition en cours.** Celle de Macha Makeïeff dure jusqu’au 3 janvier 2027.
+8. **Servez-vous du deuxième jour.** Le billet jumelé vaut encore demain : gardez le pont pour le matin.
+9. **Cherchez le passage sans marches vers la cathédrale** si vous avez une poussette. Une famille lourdement chargée conseille de demander.
+
+---
+
 ## Les erreurs à éviter
 
 - **Acheter deux billets séparés.** 22 € au lieu de 19,50 €.
@@ -126,6 +161,17 @@ Le palais propose sa web app gratuite, et le billet du pont comprend un audiogui
 
 **Peut-on laisser ses bagages ?**
 Il y a un vestiaire au palais et une consigne surveillée au pont pour les visiteurs. Pour une grosse valise, préférez une consigne en ville.
+
+**Le palais ou le pont, si je n’en choisis qu’un ?**
+Le palais : deux heures de visite pour 16 €. Le pont est court, mais à 3,50 € de plus avec le billet jumelé, il est difficile de s’en priver.
+
+---
+
+## Une fois le billet en poche
+
+Le plus simple est fait. Ce qui change tout, c’est d’arriver avec deux heures devant soi, le ventre plein et une idée de qui vivait là. Alors, même les salles vides commencent à se remplir.
+
+Placez la visite dans la journée grâce à nos [programmes heure par heure](/how-to-visit-avignon/), ou voyez [quoi visiter ensuite](/things-to-see-in-avignon/). Les papes ont laissé des traces dans toute la ville, et la [balade audio](/avignon-self-guided-walking-tour/) les suit depuis les remparts.
 
 ---
 

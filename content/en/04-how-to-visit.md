@@ -13,6 +13,8 @@ Avignon rewards an early start more than a detailed plan. The market closes at 1
 
 These plans leave room for wandering. If you want the walking part narrated, the [Avignon audio walk](#audio) covers the stretch from the walls to the river, and you can pause it for the market, the palace and lunch.
 
+The page is written for a first visit without a car and without a tour group. It tells you what to do in which order, what to leave out if time is short, and how to rescue the day when it rains, when it is Monday or when the train is late. All opening hours were checked on 23 December 2026, and the map below shows how close everything is.
+
 ---
 
 ## One day in Avignon, hour by hour
@@ -32,6 +34,10 @@ These plans leave room for wandering. If you want the walking part narrated, the
 This works from March to October. From early November to mid-December, and again from early January to early February, the palace and the bridge close at 17:00. Then go to the bridge at 13:30 and into the palace by 14:30.
 
 *The combined ticket is valid the next day too, so if the afternoon runs late, keep the bridge for the morning.*
+
+---
+
+<figure class="map"><img src="/img/map-avignon-1000.webp" srcset="/img/map-avignon-640.webp 640w, /img/map-avignon-1000.webp 1000w" sizes="(max-width:760px) 100vw, 720px" width="1000" height="920" loading="lazy" alt="Map of central Avignon with the main sights numbered"><figcaption>1 Palais des Papes · 2 Pont d’Avignon · 3 cathedral and Rocher des Doms · 4 Petit Palais · 5 Place de l’Horloge · 6 Les Halles · 7 Rue des Teinturiers · 8 Musée Calvet · 9 Musée Lapidaire · A Avignon Centre station · B Porte de l’Oulle (bus 20) · C the postcard view on Barthelasse. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></figcaption></figure>
 
 ---
 
@@ -76,9 +82,12 @@ French kitchens keep hours. One group who started looking for food around 14:00 
 
 What visitors reported paying:
 
-- breakfast in a tourist café: about €11, and it was good;
-- lunch for two with steaks and drinks on the palace square: €70;
-- dinner mains in the old town: €25–30.
+| Meal | Paid | Their comment |
+|---|---|---|
+| **Breakfast in a tourist café** | About €11 | Good |
+| **Lunch for two on the palace square**, steaks and drinks | €70 | One steak good, the other tough |
+| **Dinner main in the old town** | €25–30 | Expensive, but the foie gras was excellent |
+| **Cheese plate at dinner** | €18 | Same restaurant |
 
 Bakeries are the cheap breakfast, but most have no tables, so take your coffee elsewhere. For something local, ask for **papalines**, small pink chocolates filled with oregano liqueur. They taste better than that sounds.
 
@@ -110,6 +119,37 @@ The palace has thick walls but no air conditioning. It is cooler than the street
 
 ---
 
+## When the plan falls apart
+
+Plans fail in predictable ways. These are the ones worth preparing for.
+
+| What happens | What to do |
+|---|---|
+| **The train is two hours late** | Skip the southern lanes, eat, go to the palace, keep the bridge for last |
+| **It starts to rain at eleven** | Move the palace to the morning and the lanes to the afternoon |
+| **The market is closed** | Buy a picnic from a bakery and eat it in the Agricol Perdiguier garden |
+| **There is a long line at the palace** | Do the bridge first; the combined ticket covers both |
+| **The garden on the rock is fenced off** | Walk over the Daladier bridge for the view instead |
+| **Everyone is tired by three** | The free museums have seats, and nobody checks how much you looked at |
+
+A combined ticket helps because it is valid for two days. So does a hotel inside the walls: a half-hour rest in the afternoon is worth more than one more sight.
+
+---
+
+## Practical tips for the day
+
+1. **Have lunch booked or chosen by 12:30.** Between two and seven, many kitchens are closed.
+2. **Rent a bike in warm weather.** One traveller found the city just large enough to make it worthwhile.
+3. **Take coffee and pastry separately.** Bakeries often have no tables.
+4. **Try fougasse.** The local flatbread comes with olives, onions or anchovies and survives a day in a bag.
+5. **Choose big wheels if you bring a pushchair.** Small ones rattle on the cobbles.
+6. **Carry water in summer** and refill it before the palace.
+7. **Leave the car outside.** The free car parks have shuttles from Monday to Saturday.
+8. **Start with a few words of French.** Travellers describe people as friendly and quick to help with a translation app.
+9. **Go back out at night.** The palace square is free, lit and usually calm outside summer.
+
+---
+
 ## Mistakes to avoid
 
 - **Doing the palace first and the market last.** The market will be gone.
@@ -136,6 +176,14 @@ The centre is lively in summer and very quiet in winter. Use normal city sense, 
 
 **Is there anything to do in Avignon at night?**
 Dinner, wine bars, the lit-up palace square, and in summer evening visits to the palace. During the festival, the city barely sleeps.
+
+---
+
+## Make it your own day
+
+A good day in Avignon has one ticketed sight, one long meal and at least one wrong turn. If you have managed all three, you have done it properly.
+
+Next, check the [ticket prices and hours](/palais-des-papes-tickets/) for your date and decide [which places you really want to see](/things-to-see-in-avignon/). If you would like company that never walks too fast, take the [self-guided audio walk](/avignon-self-guided-walking-tour/): it follows the same direction as the one-day plan, and you can stop it for lunch.
 
 ---
 

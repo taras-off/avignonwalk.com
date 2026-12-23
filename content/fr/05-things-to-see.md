@@ -13,6 +13,8 @@ Les deux monuments célèbres sont à la pointe nord de la vieille ville, et la 
 
 Sur place, il y a peu d’explications. Notre [balade audioguidée](#audio) passe devant la plupart de ces lieux et raconte ce qui s’y est joué, pour 9,99 €. Voici le côté pratique.
 
+Cette page est faite pour choisir, pas pour cocher. Pour chaque lieu : le prix, le jour de fermeture, le temps nécessaire et une raison d’y aller ou de s’en passer. Les sites payants viennent d’abord parce qu’ils se préparent, les gratuits ensuite parce que ce sont souvent eux dont on se souvient. Un plan numéroté suit le tableau.
+
 ---
 
 ## Les lieux en un coup d’œil
@@ -29,6 +31,8 @@ Sur place, il y a peu d’explications. Notre [balade audioguidée](#audio) pass
 | **Musées Calvet et Lapidaire** | Gratuit | Lundi | 45 min chacun |
 
 *Prix et jours de fermeture vérifiés le 23 décembre 2026.*
+
+<figure class="map"><img src="/img/map-avignon-1000.webp" srcset="/img/map-avignon-640.webp 640w, /img/map-avignon-1000.webp 1000w" sizes="(max-width:760px) 100vw, 720px" width="1000" height="920" loading="lazy" alt="Plan du centre d’Avignon avec les principaux lieux numérotés"><figcaption>1 palais des Papes · 2 pont d’Avignon · 3 cathédrale et Rocher des Doms · 4 Petit Palais · 5 place de l’Horloge · 6 Les Halles · 7 rue des Teinturiers · 8 musée Calvet · 9 musée Lapidaire · A gare Avignon Centre · B Porte de l’Oulle (bus 20) · C la vue de carte postale, sur la Barthelasse. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></figcaption></figure>
 
 ---
 
@@ -66,7 +70,15 @@ Un jardin perché au-dessus du fleuve : canards, ombre, cadran solaire et vue s
 
 **Travaux :** une partie a rouvert le 28 février 2026. La deuxième phase est prévue de septembre 2026 à juin 2027 et touche les rampes et le belvédère. Les chiens ne sont pas admis.
 
-Si la terrasse est fermée, le toit du palais et la berge de la Barthelasse offrent le même paysage sous un autre angle.
+Si la terrasse est fermée, voici où trouver la vue.
+
+| Point de vue | Ce que l’on voit | Prix | Meilleure lumière |
+|---|---|---|---|
+| **Berge de la Barthelasse** | Pont, palais et remparts ensemble | Gratuit | Fin d’après-midi |
+| **Pont Daladier** | La ville depuis le fleuve | Gratuit | Fin d’après-midi |
+| **Terrasse du palais** | Les toits, le Rhône, la Vierge dorée | Billet du palais | Par temps clair |
+| **Pont d’Avignon** | Remparts et fleuve de près | 6 € | Matin |
+| **Villeneuve-lès-Avignon** | Toute la silhouette de la ville | Gratuit | Soir |
 
 ---
 
@@ -114,7 +126,15 @@ Une petite église gothique sur une petite place, à deux pas des boutiques. Arr
 
 Calvet occupe un hôtel particulier du XVIIIe siècle : peintures, sculptures et tout ce qu’un médecin collectionneur jugeait bon de garder. Le Lapidaire présente la sculpture antique dans l’ancienne chapelle des Jésuites, rue de la République. C’est le musée gratuit où l’on entre le plus facilement en passant.
 
-Fermés le lundi, mêmes horaires que le Petit Palais.
+Quel musée gratuit choisir ?
+
+| Musée | Pour | Temps |
+|---|---|---|
+| **Petit Palais** | La peinture italienne du Moyen Âge et du début de la Renaissance | 1 h |
+| **Calvet** | Un hôtel particulier avec un peu de tout | 45–60 min |
+| **Lapidaire** | La sculpture grecque, romaine et gauloise dans une chapelle baroque | 30–45 min |
+
+Tous trois sont fermés le lundi et ont les mêmes horaires d’hiver et d’été.
 
 ---
 
@@ -149,6 +169,35 @@ Une demi-journée. Marché le jeudi matin.
 
 ---
 
+## Quels lieux vous correspondent
+
+| Si vous aimez | Commencez par | Puis |
+|---|---|---|
+| **L’histoire** | Le palais, avec un guide | Le fort et la Chartreuse de Villeneuve |
+| **L’art** | Le Petit Palais | Les fresques des chapelles du palais |
+| **La table** | Les Halles avant midi | Un dîner près de la rue des Teinturiers |
+| **La photo** | La Barthelasse en fin de journée | La rue des Teinturiers le matin |
+| **Voyager avec des enfants** | Le pont et le carrousel | Le comptage des Vierges |
+| **Ne rien dépenser** | Remparts, cathédrale, Halles | Un musée municipal au choix |
+
+Une visiteuse a pu entrer dans les archives départementales installées au palais : deux kilomètres de rayonnages dans la première chapelle de Benoît XII. Le billet ordinaire n’y mène pas, mais cela rappelle que le bâtiment travaille encore.
+
+---
+
+## Conseils pratiques
+
+1. **Le sud le matin, le nord l’après-midi.** Les Halles décident pour vous.
+2. **Allez à la cathédrale avant midi ou après 14 h 30.** Elle ferme à l’heure du déjeuner.
+3. **Venez aux Halles le samedi** si vous aimez cuisiner : c’est en général le jour des démonstrations.
+4. **Parlez aux commerçants.** Un visiteur en a appris plus que sur les étiquettes.
+5. **Faites aussi le tour du palais.** La ruelle derrière montre la hauteur des murs.
+6. **Gardez le Lapidaire pour une averse.** Il est sur la rue principale, et gratuit.
+7. **Photographiez le pont depuis l’autre rive.** De ce côté-ci, on a surtout la route.
+8. **Cherchez le Ventoux un jour de vent.** L’air est alors le plus clair.
+9. **Vérifiez l’accès au jardin avant de monter.** L'[office de tourisme](https://avignon-tourisme.com/) annonce les fermetures.
+
+---
+
 ## Les erreurs à éviter
 
 - **Ne voir que le nord.** Le sud est plus intime.
@@ -174,6 +223,14 @@ Non, mais on peut les longer et franchir les anciennes portes.
 
 **Que voir autour d’Avignon ?**
 Villeneuve-lès-Avignon en face, Arles en train, le pont du Gard, Châteauneuf-du-Pape et le Luberon en voiture ou en excursion.
+
+---
+
+## Par quoi commencer ?
+
+S’il ne fallait qu’un lieu, choisissez selon l’humeur : le palais pour une matinée en forme, la rue des Teinturiers pour un après-midi sans programme, la berge pour la dernière heure de lumière.
+
+Pour faire une journée de cette liste, ouvrez les [programmes heure par heure](/how-to-visit-avignon/). Pour les deux sites payants, voyez les [billets et horaires](/palais-des-papes-tickets/). Et si, devant une façade, vous vous demandez qui a bien pu la faire construire, c’est pour ce moment-là que [notre balade audio](/avignon-self-guided-walking-tour/) existe.
 
 ---
 

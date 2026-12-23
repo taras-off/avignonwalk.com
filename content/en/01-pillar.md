@@ -13,6 +13,8 @@ Every French child can sing about the bridge of Avignon. Far fewer visitors can 
 
 This guide is for people who want a bit more than that. It covers which ticket makes sense, what is shut for works right now, when the lanes go quiet, and what other travellers wish they had known. If you also want the stories, our [self-guided audio walk through Avignon](#audio) starts at the city walls near the station and ends by the bridge: 23 stops, an offline map and about an hour and a half of audio you start yourself.
 
+You will also find the parts brochures leave out: why Monday is awkward, which car parks are free, and where the [official opening hours](https://palais-des-papes.com/) differ from what old articles say.
+
 ---
 
 ## Avignon at a glance
@@ -37,7 +39,7 @@ This guide is for people who want a bit more than that. It covers which ticket m
 
 In 1309 a pope settled here instead of in Rome. His successors stayed for most of the 14th century, and a mid-sized river town suddenly had to house a court, its bankers, its lawyers and everyone who wanted something from them. Most of what you come to see was built in that rush.
 
-The result is unusually compact. The largest Gothic palace in the world, a cathedral, a broken medieval bridge and a rock garden with a view all stand within a few minutes of each other, inside a ring of walls you can still walk around. UNESCO listed the group in 1995.
+The result is unusually compact. The largest Gothic palace in the world, a cathedral, a broken medieval bridge and a rock garden with a view all stand within a few minutes of each other, inside a ring of walls you can still walk around. [UNESCO listed the group](https://whc.unesco.org/en/list/228) in 1995.
 
 What people come for:
 
@@ -190,7 +192,9 @@ No. It is a separate product by TouringBee: €9.99, valid for a year, works off
 
 ## Continue exploring
 
-Start with the page that matches your next decision.
+You now know more about Avignon than most people who get off the train. Pick a day that is not Monday, decide between one day and two, and buy the combined ticket. The city does the rest, especially early in the morning, when the lanes are empty and the bakeries are not.
+
+The palace and the bridge will tell you what popes and engineers did here. For what happened in the streets between them, take [our audio walk](#audio) along. Otherwise, start with the page that matches your next decision.
 
 - [Palais des Papes and bridge: tickets and hours](/palais-des-papes-tickets/)
 - [How to visit Avignon: hour-by-hour plans](/how-to-visit-avignon/)

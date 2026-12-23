@@ -13,6 +13,8 @@ Quasi tutte le mappe uniscono il palazzo, il ponte e Place de l'Horloge, che avr
 
 L'[audioguida di Avignone](#audio) unisce le due metà in un'unica passeggiata. Segui la mappa sul telefono e avvii ogni storia quando sei nel punto giusto. Nessuno ti aspetta, e nessuno ti mette fretta davanti a una panetteria.
 
+Questa pagina fa per te se ti piace camminare con i tuoi tempi e sapere che cosa stai guardando. Spiega cosa include la passeggiata, a che ora partire, come inserire il palazzo e il ponte, e quali piccoli dettagli possono rovinare una bella mattina. L'audioguida la facciamo noi, quindi diciamo anche che cosa non fa.
+
 ---
 
 ## Cosa include
@@ -94,6 +96,48 @@ Per gli interni serve un [biglietto del palazzo o combinato](/palais-des-papes-t
 
 ---
 
+## A chi piacerà, e a chi no
+
+| Tu | La nostra risposta sincera |
+|---|---|
+| **Preferisci le storie alle date** | Sì, la guida è scritta così |
+| **Viaggi con bambini dagli 8 anni circa** | Sì, in due parti e con sosta al mercato |
+| **Conosci solo il palazzo** | Sì, quasi tutto il percorso sarà nuovo |
+| **Vuoi discutere e fare domande** | Meglio una visita guidata |
+| **Hai in tutto un'ora e mezza** | Questa volta no: guarda la piazza e il ponte |
+
+---
+
+## Dove fare una pausa
+
+Il percorso ha una metà naturale: il mercato è la tappa 13 di 23. La prima parte è del sud tranquillo, la seconda delle grandi piazze e del fiume.
+
+| Luogo | Per cosa | Da sapere |
+|---|---|---|
+| **Rue des Teinturiers** | Un caffè lungo il canale | Calma prima delle dieci, animata la sera |
+| **Les Halles** | Una seconda colazione o un pranzo presto | Chiude alle 14:00 e il lunedì |
+| **Place de l'Horloge** | Bagni, giostra, qualcosa da bere | La posizione si paga |
+| **Piazza del palazzo** | Sedersi sui gradini | Poca ombra d'estate |
+| **Riva vicino al ponte** | L'ultima foto | Esposta al maestrale |
+
+Una viaggiatrice che girava in bici alle 9:30 l'ha definito il modo migliore di vedere Avignone con il caldo. La passeggiata segue la stessa idea: presto, piano, con le soste.
+
+---
+
+## Consigli pratici per la passeggiata
+
+1. **Parti entro le 11:00 se vuoi il mercato.** La prima metà richiede più di un'ora con le storie.
+2. **Lascia un orecchio libero.** Bici e furgoni dividono le strade strette.
+3. **Siediti per le storie più lunghe.** Una panchina, un gradino o una fontana è quasi sempre vicino.
+4. **Porta qualche moneta** per i banchi piccoli.
+5. **Tieni una giacca per la fine.** Le ultime tappe sono vicino al fiume, dove si sente il vento.
+6. **Se piove, riparati al mercato** e riprendi dopo.
+7. **Guarda in alto agli angoli.** Molte Madonne sono sopra l'altezza degli occhi.
+8. **Lascia che siano i bambini a premere play.** Così camminano fino al numero dopo.
+9. **Salva il biglietto del palazzo sul telefono prima di entrare.** I muri bloccano la rete.
+
+---
+
 ## Errori da evitare
 
 - **Scambiare 1,5 ore per la durata della visita.** È quella dell'audio. Con le pause è mezza giornata.
@@ -125,6 +169,14 @@ Sì, sullo stesso telefono, con auricolari condivisi o uno sdoppiatore.
 
 **Posso farla in più giorni?**
 Sì. L'accesso dura un anno.
+
+---
+
+## La tua prima tappa
+
+Non c'è niente da organizzare. Scarica la passeggiata stasera, metti la sveglia un po' troppo presto e fatti trovare alle mura con le persiane ancora chiuse.
+
+Se vuoi anche entrare, guarda prima i [biglietti del palazzo e del ponte](/palais-des-papes-tickets/), poi come si incastra tutto nei [programmi di uno e due giorni](/how-to-visit-avignon/). Persona o auricolari? Li mettiamo a confronto [senza fingere che vinca sempre il nostro](/avignon-guided-vs-self-guided-tour/). E in cima a questa pagina c'è un estratto da ascoltare prima di decidere.
 
 ---
 

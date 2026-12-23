@@ -13,6 +13,8 @@ In Francia ogni bambino canta la filastrocca del ponte di Avignone. Molti meno a
 
 Questa guida è per chi vuole qualcosa di più: quale biglietto conviene, cosa è chiuso per lavori, quando si svuotano le strade e cosa avrebbero voluto sapere prima altri viaggiatori. Se vuoi anche le storie, la nostra [passeggiata con audioguida ad Avignone](#audio) parte dalle mura, vicino alla stazione, e finisce al ponte: 23 tappe, una mappa offline e circa un'ora e mezza di audio che avvii tu.
 
+Troverai anche quello che i dépliant non dicono: perché il lunedì complica i piani, quali parcheggi sono gratuiti e in che cosa gli [orari ufficiali](https://palais-des-papes.com/) differiscono da quelli di vecchi articoli.
+
 ---
 
 ## Avignone in breve
@@ -37,7 +39,7 @@ Questa guida è per chi vuole qualcosa di più: quale biglietto conviene, cosa �
 
 Nel 1309 un papa si stabilì qui anziché a Roma. I successori rimasero per buona parte del Trecento, e una città media sul fiume dovette di colpo ospitare una corte, i suoi banchieri, i suoi giuristi e chiunque avesse qualcosa da chiedere. Quasi tutto quello che vieni a vedere nacque in quella fretta.
 
-Il risultato è molto raccolto: il più grande palazzo gotico del mondo, una cattedrale, un ponte spezzato e un giardino su una roccia, a pochi minuti l'uno dall'altro e dentro mura di cui puoi ancora fare il giro. L'UNESCO ha iscritto il complesso nel 1995.
+Il risultato è molto raccolto: il più grande palazzo gotico del mondo, una cattedrale, un ponte spezzato e un giardino su una roccia, a pochi minuti l'uno dall'altro e dentro mura di cui puoi ancora fare il giro. L'[UNESCO ha iscritto il complesso](https://whc.unesco.org/en/list/228) nel 1995.
 
 Per cosa si viene:
 
@@ -190,7 +192,9 @@ No. È un prodotto separato di TouringBee: 9,99 €, valido un anno, offline. Ra
 
 ## Continua a esplorare
 
-Scegli la pagina che risponde alla tua prossima domanda.
+Ne sai già più della maggior parte di chi scende dal treno. Scegli un giorno che non sia lunedì, decidi se restare uno o due giorni e prendi il biglietto combinato. Il resto lo fa la città, soprattutto al mattino presto, quando i vicoli sono vuoti e le panetterie no.
+
+Il palazzo e il ponte raccontano che cosa fecero qui papi e costruttori. Per quello che successe nelle strade in mezzo, porta con te [la nostra passeggiata con audioguida](#audio). Altrimenti apri la pagina che risponde alla tua prossima domanda.
 
 - [Palazzo dei Papi e ponte: biglietti e orari](/palais-des-papes-tickets/)
 - [Come visitare Avignone: programmi ora per ora](/how-to-visit-avignon/)

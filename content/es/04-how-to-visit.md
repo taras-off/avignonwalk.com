@@ -13,6 +13,8 @@ En Aviñón vale más madrugar que planificar mucho. El mercado cierra a las 14:
 
 Estos planes dejan hueco para perderse. Si quieres que alguien te cuente el camino, el [paseo con audioguía por Aviñón](#audio) cubre el tramo de las murallas al río, y puedes pausarlo para el mercado, el palacio y la comida.
 
+La página está pensada para una primera visita, sin coche y sin grupo. Te dice en qué orden hacer las cosas, qué dejar fuera si falta tiempo y cómo salvar el día cuando llueve, cuando es lunes o cuando el tren llega tarde. Los horarios se comprobaron el 23 de diciembre de 2026, y el plano de más abajo muestra lo cerca que está todo.
+
 ---
 
 ## Un día en Aviñón, hora a hora
@@ -32,6 +34,10 @@ Estos planes dejan hueco para perderse. Si quieres que alguien te cuente el cami
 Funciona de marzo a octubre. De principios de noviembre a mediados de diciembre, y de principios de enero a principios de febrero, el palacio y el puente cierran a las 17:00: ve al puente a las 13:30 y entra en el palacio antes de las 14:30.
 
 *La entrada conjunta sirve también al día siguiente. Si la tarde se alarga, deja el puente para la mañana.*
+
+---
+
+<figure class="map"><img src="/img/map-avignon-1000.webp" srcset="/img/map-avignon-640.webp 640w, /img/map-avignon-1000.webp 1000w" sizes="(max-width:760px) 100vw, 720px" width="1000" height="920" loading="lazy" alt="Plano del centro de Aviñón con los lugares principales numerados"><figcaption>1 Palacio de los Papas · 2 puente de Aviñón · 3 catedral y Rocher des Doms · 4 Petit Palais · 5 plaza del Reloj · 6 Les Halles · 7 calle de los Tintoreros · 8 Museo Calvet · 9 Museo Lapidario · A estación Avignon Centre · B Porte de l’Oulle (autobús 20) · C la vista de postal, en Barthelasse. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></figcaption></figure>
 
 ---
 
@@ -76,9 +82,12 @@ Si vienes de España, adelanta el reloj: aquí se come a las 12:30. Un grupo que
 
 Lo que han pagado otros viajeros:
 
-- desayuno en un café turístico: unos 11 €, y estaba bueno;
-- comida para dos en la plaza del palacio, filetes y bebida: 70 €;
-- platos principales de cena en el casco antiguo: 25–30 €.
+| Comida | Pagaron | Su opinión |
+|---|---|---|
+| **Desayuno en un café turístico** | Unos 11 € | Bueno |
+| **Comida para dos en la plaza del palacio**, filetes y bebida | 70 € | Un filete bueno, el otro duro |
+| **Plato principal de cena en el casco antiguo** | 25–30 € | Caro, pero el foie era excelente |
+| **Tabla de quesos** | 18 € | Mismo restaurante |
 
 La panadería es el desayuno más barato, aunque muchas no tienen mesas. Como dulce local, pide **papalines**, bombones rosas rellenos de licor de orégano. Saben mejor de lo que suena.
 
@@ -110,6 +119,37 @@ El palacio tiene muros gruesos, pero no aire acondicionado.
 
 ---
 
+## Cuando el plan se tuerce
+
+Los planes fallan siempre de las mismas maneras. Estas son las que conviene prever.
+
+| Qué pasa | Qué hacer |
+|---|---|
+| **El tren llega dos horas tarde** | Sáltate el sur, come, ve al palacio y deja el puente para el final |
+| **Empieza a llover a las once** | Palacio por la mañana, callejuelas por la tarde |
+| **El mercado está cerrado** | Picnic de panadería en el jardín Agricol Perdiguier |
+| **Hay cola en el palacio** | Empieza por el puente: la entrada conjunta vale para los dos |
+| **El jardín de la roca está vallado** | Busca la vista en el puente Daladier |
+| **A las tres nadie puede más** | Los museos gratuitos tienen asientos, y nadie comprueba cuánto has mirado |
+
+Ayuda la entrada conjunta, que vale dos días. Y un hotel dentro de las murallas: media hora de descanso por la tarde rinde más que otro monumento.
+
+---
+
+## Consejos prácticos para el día
+
+1. **Ten elegida la mesa antes de las 12:30.** Entre las dos y las siete muchas cocinas están cerradas.
+2. **Alquila una bici con buen tiempo.** A una viajera la ciudad le pareció lo bastante grande para que compense.
+3. **Café por un lado y bollería por otro.** Las panaderías no suelen tener mesas.
+4. **Prueba la fougasse,** el pan plano local con aceitunas, cebolla o anchoas. Aguanta un día en la mochila.
+5. **Si llevas carrito, que tenga ruedas grandes.** Las pequeñas traquetean en los adoquines.
+6. **Lleva agua en verano** y rellena antes del palacio.
+7. **Deja el coche fuera.** Los aparcamientos gratuitos tienen lanzadera de lunes a sábado.
+8. **Empieza con dos palabras de francés.** Los viajeros describen a la gente como amable y dispuesta a usar el traductor.
+9. **Vuelve a salir de noche.** La plaza del palacio está iluminada, es gratis y fuera del verano suele estar tranquila.
+
+---
+
 ## Errores que conviene evitar
 
 - **Primero el palacio y luego el mercado.** Ya habrá cerrado.
@@ -136,6 +176,14 @@ Cenar, un bar de vinos, la plaza del palacio iluminada y, en verano, visitas noc
 
 **¿Es buena idea ir en domingo?**
 Sí. Abren museos, mercado, palacio y puente. Solo fallan algunos autobuses.
+
+---
+
+## Hazlo a tu manera
+
+Un buen día en Aviñón tiene un monumento de pago, una comida larga y al menos un giro equivocado. Si has logrado los tres, lo has hecho bien.
+
+Ahora mira los [precios y horarios](/palais-des-papes-tickets/) para tu fecha y elige [los sitios que de verdad te apetecen](/things-to-see-in-avignon/). Si quieres compañía que nunca camina demasiado deprisa, llévate el [paseo con audioguía](/avignon-self-guided-walking-tour/): va en la misma dirección que el plan de un día y se para para comer.
 
 ---
 

@@ -13,6 +13,8 @@ Schlechte Monate gibt es für Avignon nicht, nur böse Überraschungen. Manche s
 
 Der Stein sieht zu jeder Jahreszeit gut aus. Mit dem [Audio-Rundgang](#audio) wählen Sie auch die Uhrzeit selbst, und die ist im Juli wichtiger als der Monat.
 
+Diese Seite hilft Ihnen, erst einen Monat und dann eine Uhrzeit zu wählen. Sie finden Wetter, Andrang, die Festivaltermine 2027, die Wahrheit über den Lavendel und was im Winter schließt. Die Termine haben wir bei den Veranstaltern geprüft, die Öffnungszeiten bei den Häusern selbst. Wo niemand verlässliche Zahlen hat, sagen wir das.
+
 ---
 
 ## Monat für Monat
@@ -106,6 +108,61 @@ Ein Reisender geriet zufällig in Millévin: ein Umzug kostümierter Winzer und 
 
 ---
 
+## Welcher Wochentag?
+
+Alle reden vom Monat, dabei macht der Wochentag viel aus.
+
+| Tag | Dafür | Dagegen |
+|---|---|---|
+| **Montag** | Palast und Brücke offen, ruhige Gassen | Museen, Kathedrale und Les Halles zu |
+| **Dienstag–Mittwoch** | Alles geöffnet | Nichts Ernstes |
+| **Donnerstag** | Vormittagsmarkt in Villeneuve | – |
+| **Samstag** | Markt auf der Place des Carmes, 8–13 Uhr | Volle Einkaufsstraßen |
+| **Sonntag** | Museen und Les Halles offen | Weniger Busse, einige Läden zu |
+
+Wenn Sie frei wählen können, kommen Sie dienstags oder donnerstags.
+
+---
+
+## Was in den Koffer gehört
+
+| Jahreszeit | Einpacken | Weil |
+|---|---|---|
+| **Winter** | Mütze, Schal, warme Socken | Draußen Wind, im Palast keine Heizung |
+| **Frühling** | Mehrere Schichten, Windjacke | Sonniger Platz und windige Brücke am selben Vormittag |
+| **Sommer** | Hut, Wasserflasche, kleiner Schirm, Mückenschutz | Hitze, Schauer, Mücken in Innenhöfen |
+| **Herbst** | Leichte Jacke, regenfeste Schuhe | Oktoberregen |
+
+---
+
+## Was Sie wann buchen sollten
+
+| Was | Im Juli | Übriges Jahr |
+|---|---|---|
+| **Hotel innerhalb der Mauern** | Mehrere Monate vorher | Einige Wochen, zu Ostern und an Brückentagen früher |
+| **Festivalkarten** | Zum Verkaufsstart nach dem Programm im April | – |
+| **Palast** | Online vor der Reise | In der Saison online, im Winter am selben Tag |
+| **TGV** | So früh wie möglich | Zwei bis drei Wochen vorher |
+| **Lavendel- oder Weintour** | Eine Woche oder mehr | Einige Tage |
+
+Diese Fristen sind unser Rat. Für das Festival gelten die Angaben auf [festival-avignon.com](https://festival-avignon.com/en) und auf der [Website des Off](https://www.festivaloffavignon.com/).
+
+---
+
+## Praktische Tipps nach Jahreszeit
+
+1. **Im Sommer halten Sie Mittagsschlaf.** Ein Reisender gab das Gehen in der Sonne bei 35 °C auf und kam erst abends wieder heraus.
+2. **Setzen Sie sich im Juli in kleinen Theatern nah an die Tür.** Manche Säle werden sehr heiß.
+3. **Wagen Sie ein fremdsprachiges Stück.** Mehrere haben englische und französische Übertitel.
+4. **Fragen Sie im Winter, womit die Wohnung geheizt wird.** Eine Klimaanlage auf „warm“ ist kein Heizkörper.
+5. **Nehmen Sie beim Camping im Frühling einen Platz in der Sonne.** Der Schatten, den im August alle wollen, ist im April kalt.
+6. **Kommen Sie am dritten Donnerstag im November** wegen des jungen Weins und der kostümierten Winzer.
+7. **Fahren Sie mit dem Rad zuerst gegen den Mistral.** Zurück schiebt er Sie.
+8. **Denken Sie an die Zeitumstellung.** Ende Oktober wird es gegen 17:30 Uhr dunkel.
+9. **Reisen Sie zum Festival mit dem Zug.** Ab Mittag sind die Tore für Autos zu.
+
+---
+
 ## Fehler, die Sie vermeiden können
 
 - **Im Juli buchen, ohne auf das Festival zu achten.** Preise und Lautstärke steigen gemeinsam.
@@ -133,6 +190,17 @@ Die mittleren Höchstwerte im Juli liegen bei 31–32 °C, einzelne Tage über 3
 
 **Ist der Rocher des Doms im Winter geöffnet?**
 Ja, mit kürzeren Zeiten. 2026/27 ist zusätzlich ein Teil wegen Bauarbeiten gesperrt.
+
+**Wann blüht der Lavendel bei Avignon?**
+Peilen Sie Mitte Juli an. Es hängt von Höhe und Wetter ab, Anfang Juni ist zu früh.
+
+---
+
+## Wählen Sie Ihre Woche
+
+Sie zögern noch? Nehmen Sie die zweite Maihälfte oder Mitte September und hören Sie auf zu lesen. Sie bekommen milde Abende, lange Öffnungszeiten im Palast und einen Tisch im Freien.
+
+Danach das Praktische: [Züge und Parken](/how-to-get-to-avignon/), [Tickets](/palais-des-papes-tickets/) und ein [Plan für den Tag](/how-to-visit-avignon/). Halten Sie sich in jedem Monat einen sehr frühen Morgen frei. Dann gehört Avignon denen, die wach sind, und der [Audio-Rundgang](/avignon-self-guided-walking-tour/) macht am meisten Freude.
 
 ---
 

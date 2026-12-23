@@ -13,6 +13,8 @@ Nous vendons l’une des options de cette page. Lisez-la en le sachant : nous d
 
 La nôtre, c’est l'[audioguide d’Avignon](#audio) : 23 étapes, une carte hors ligne et environ une heure et demie d’audio pour les rues entre les remparts et le pont. Il ne vous emmène pas à l’intérieur du palais.
 
+Vous trouverez les prix, les durées et les langues côte à côte, trois journées types avec leur coût complet et les questions à poser avant de payer qui que ce soit. La comparaison vise les voyageurs indépendants qui passent un ou deux jours en ville. Pour un groupe de trente, appelez plutôt l'[office de tourisme](https://avignon-tourisme.com/) : c’est leur quotidien. Les autres peuvent décider en cinq minutes.
+
 ---
 
 ## Les options côte à côte
@@ -105,6 +107,59 @@ Ce ne sont pas les mêmes produits : la ville d’un côté, le palais avec ent
 
 ---
 
+## Trois journées types et leur prix
+
+Par adulte, entrées comprises. Repas et transports en plus.
+
+| Votre journée | Ce qu’elle comprend | Total |
+|---|---|---|
+| **Seul** | Palais et pont (19,50 €), audioguide (9,99 €) | 29,49 € |
+| **Palais avec guide** | Visite guidée (20 €), pont (6 €), audioguide (9,99 €) | 35,99 € |
+| **La ville seulement** | Audioguide, musées gratuits, cathédrale, remparts | 9,99 € |
+
+L’option du milieu coûte 6,50 € de plus que la première et vous donne quelqu’un à interroger. Si la politique du Moyen Âge vous intéresse un peu, c’est celle que nous conseillons.
+
+---
+
+## Quelle option pour qui
+
+| Voyageurs | Au palais | En ville |
+|---|---|---|
+| **Couple en week-end** | Visite guidée | Audioguide |
+| **Famille avec jeunes enfants** | Billet et porte-bébé, une heure | Petit train, ou la moitié de la balade |
+| **Famille avec ados** | Web app, à leur rythme | Audioguide, un téléphone chacun si possible |
+| **Voyageur seul** | Visite guidée, pour la compagnie | Audioguide le soir |
+| **Croisiériste avec quatre heures** | Billet simple | Du pont à la place de l’Horloge |
+| **Deuxième visite** | Exposition ou soirée d’été | Les rues du sud |
+
+Presque personne n’a besoin d’un guide pour tout. C’est au palais que les explications comptent le plus, parce que les murs sont nus.
+
+---
+
+## Le point faible de chacun
+
+- **La visite guidée du palais** part à heures fixes, et l’on ne s’attarde pas devant les fresques.
+- **La visite en groupe** avance au pas du plus lent. En juillet, c’est celui qui cherche l’ombre.
+- **Le guide privé** vaut ce que vaut le guide. Demandez-lui sa spécialité.
+- **Le petit train** a vue sur la circulation.
+- **Notre audioguide** exige un téléphone chargé et un peu d’initiative.
+- **La web app du palais** dépend du wifi et de vos écouteurs.
+
+---
+
+## Conseils pratiques pour choisir
+
+1. **Réservez d’abord la visite du palais.** Le reste de la journée s’organise autour.
+2. **Demandez la taille du groupe.** Quinze ou quarante personnes, ce n’est pas la même visite.
+3. **Pour les vignobles, partez avec un chauffeur.** Le voyageur cité plus haut a dégusté dans quatre ou cinq domaines.
+4. **Emportez un sandwich pour la lavande.** Une voyageuse l’a fait et s’en est félicitée : les arrêts sont courts.
+5. **Mettez des chaussures fermées dans les champs.** Une autre y est allée en ballerines et a trouvé du sable et des cailloux.
+6. **Écoutez un extrait avant d’acheter un audioguide.** Vous passerez une heure et demie avec cette voix.
+7. **Gardez de la monnaie pour le pourboire** après une visite dite gratuite.
+8. **L’été, visite tôt et balade tard,** ou l’inverse, mais rien à quinze heures.
+
+---
+
 ## Les erreurs à éviter
 
 - **Payer un guide privé sans que l’entrée du palais soit comprise.** Lisez le détail.
@@ -130,6 +185,14 @@ Sur le site officiel du palais. Elles changent selon la saison.
 
 **Faut-il réserver l’audioguide pour une date ?**
 Non. La fenêtre d’achat affiche une date, mais l’accès dure un an.
+
+---
+
+## Alors, qui vous montre Avignon ?
+
+Pour la plupart des gens, le mieux est un mélange : un expert au palais, leurs propres pieds en ville. C’est moins cher qu’une journée entière avec guide, et il reste de la place pour le café que l’on n’avait pas prévu.
+
+Regardez les prix sur la [page des billets](/palais-des-papes-tickets/), puis comment tout s’organise [en un ou deux jours](/how-to-visit-avignon/). Si la partie à pied vous revient, voyez [ce que couvre la balade audio](/avignon-self-guided-walking-tour/) et écoutez l’extrait. En une minute, vous saurez.
 
 ---
 

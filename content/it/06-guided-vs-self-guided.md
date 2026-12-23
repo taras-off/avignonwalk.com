@@ -13,6 +13,8 @@ Una delle opzioni di questa pagina la vendiamo noi. Leggila sapendolo: diciamo a
 
 La nostra è l'[audioguida di Avignone](#audio): 23 tappe, mappa offline e circa un'ora e mezza di audio per le strade tra le mura e il ponte. Non ti porta dentro il palazzo.
 
+Trovi prezzi, durate e lingue uno accanto all'altro, tre giornate tipo con il costo completo e le domande da fare prima di pagare qualcuno. Il confronto è per chi viaggia in autonomia e passa uno o due giorni in città. Se organizzi un gruppo di trenta persone, chiama piuttosto l'[ufficio turistico](https://avignon-tourisme.com/en/), che lo fa ogni giorno. Tutti gli altri possono decidere in cinque minuti.
+
 ---
 
 ## Le opzioni a confronto
@@ -105,6 +107,59 @@ Non sono la stessa cosa: una è la città, l'altra il palazzo con ingresso. Una 
 
 ---
 
+## Tre giornate tipo e quanto costano
+
+Per adulto, ingressi compresi. Pasti e trasporti a parte.
+
+| La tua giornata | Cosa comprende | Totale |
+|---|---|---|
+| **Da solo** | Palazzo e ponte (19,50 €), audioguida (9,99 €) | 29,49 € |
+| **Palazzo con guida** | Visita guidata (20 €), ponte (6 €), audioguida (9,99 €) | 35,99 € |
+| **Solo la città** | Audioguida, musei gratuiti, cattedrale, mura | 9,99 € |
+
+L'opzione di mezzo costa 6,50 € più della prima e ti dà qualcuno a cui chiedere. Se la politica medievale ti interessa anche solo un po', è quella che consigliamo.
+
+---
+
+## Quale opzione per chi
+
+| Viaggiatori | Nel palazzo | In città |
+|---|---|---|
+| **Coppia nel fine settimana** | Visita guidata | Audioguida |
+| **Famiglia con bambini piccoli** | Biglietto e marsupio, un'ora | Trenino o metà percorso |
+| **Famiglia con adolescenti** | Web app, con i loro tempi | Audioguida, un telefono a testa se possibile |
+| **Chi viaggia da solo** | Visita guidata, per la compagnia | Audioguida la sera |
+| **Crocierista con quattro ore** | Solo biglietto | Dal ponte a Place de l'Horloge |
+| **Seconda visita** | Mostra o serata estiva | Le strade a sud |
+
+Quasi nessuno ha bisogno di una guida per tutto. Le spiegazioni contano soprattutto nel palazzo, perché le pareti sono nude.
+
+---
+
+## Il punto debole di ognuna
+
+- **La visita guidata del palazzo** ha orari fissi, e davanti agli affreschi non ci si può attardare.
+- **La passeggiata di gruppo** va al passo del più lento. A luglio è chi cerca l'ombra.
+- **La guida privata** vale quanto vale la persona. Chiedi in cosa è specializzata.
+- **Il trenino** ha vista sul traffico.
+- **La nostra audioguida** vuole un telefono carico e un po' di iniziativa.
+- **La web app del palazzo** dipende dal Wi-Fi e dai tuoi auricolari.
+
+---
+
+## Consigli pratici per scegliere
+
+1. **Prenota prima la visita del palazzo.** Il resto della giornata si organizza intorno.
+2. **Chiedi quante persone ci sono nel gruppo.** Quindici e quaranta sono due visite diverse.
+3. **Per le cantine, vai con un autista.** Il viaggiatore di prima ha assaggiato in quattro o cinque.
+4. **Portati un panino nelle gite alla lavanda.** Una viaggiatrice l'ha fatto ed è stata contenta: le soste sono brevi.
+5. **Scarpe chiuse nei campi.** Un'altra ci è andata in ballerine e ha trovato sabbia e sassi appuntiti.
+6. **Ascolta un estratto prima di comprare qualsiasi audioguida.** Passerai un'ora e mezza con quella voce.
+7. **Tieni qualche moneta per la mancia** se fai un tour cosiddetto gratuito.
+8. **D'estate, visita presto e passeggiata tardi,** o il contrario, ma niente alle tre.
+
+---
+
 ## Errori da evitare
 
 - **Pagare una guida privata senza l'ingresso al palazzo.** Leggi cosa è compreso.
@@ -130,6 +185,14 @@ Per il palazzo, la sua. Per le strade, la nostra ha 23 tappe e funziona offline.
 
 **Devo prenotare l'audioguida per una data?**
 No. Nella finestra d'acquisto compare una data, ma l'accesso dura un anno.
+
+---
+
+## Allora, chi ti mostra Avignone?
+
+Per la maggior parte delle persone funziona un misto: un esperto nel palazzo e i propri piedi in città. Costa meno di una giornata intera con guida e lascia spazio al caffè che non era in programma.
+
+Guarda i prezzi nella [pagina dei biglietti](/palais-des-papes-tickets/) e come si incastrano le cose in [uno o due giorni](/how-to-visit-avignon/). Se la parte a piedi la fai tu, vedi [che cosa copre la passeggiata con audioguida](/avignon-self-guided-walking-tour/) e ascolta l'estratto. In un minuto saprai se fa per te.
 
 ---
 

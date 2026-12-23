@@ -13,6 +13,8 @@ La plupart des plans relient le palais, le pont et la place de l’Horloge, que 
 
 L'[audioguide d’Avignon](#audio) réunit ces deux moitiés en une seule promenade. Vous suivez la carte sur votre téléphone et lancez chaque récit une fois au bon endroit. Personne ne vous attend, et personne ne vous presse devant une boulangerie.
 
+Cette page s’adresse à ceux qui aiment marcher à leur rythme et savoir ce qu’ils regardent. Elle explique ce que comprend la balade, à quelle heure partir, comment placer le palais et le pont autour, et quels détails peuvent gâcher une belle matinée. C’est nous qui faisons cet audioguide : nous disons donc aussi ce qu’il ne fait pas.
+
 ---
 
 ## Ce que comprend la balade
@@ -94,6 +96,48 @@ Pour les intérieurs, il vous faut un [billet du palais ou un billet jumelé](/p
 
 ---
 
+## À qui la balade plaira, et à qui moins
+
+| Vous | Notre réponse honnête |
+|---|---|
+| **Préférez les histoires aux dates** | Oui, le guide est écrit ainsi |
+| **Voyagez avec des enfants de plus de 8 ans environ** | Oui, en deux fois, avec une pause aux Halles |
+| **Ne connaissez que le palais** | Oui, presque tout le parcours sera nouveau |
+| **Aimez discuter et poser des questions** | Prenez plutôt une visite guidée |
+| **N’avez qu’une heure et demie** | Une autre fois : voyez la place et le pont |
+
+---
+
+## Où faire une pause
+
+Le parcours a un milieu tout trouvé : les Halles sont la 13e étape sur 23. La première moitié appartient au sud tranquille, la seconde aux grandes places et au fleuve.
+
+| Lieu | Pour | À savoir |
+|---|---|---|
+| **Rue des Teinturiers** | Un café au bord du canal | Calme avant dix heures, animée le soir |
+| **Les Halles** | Un second petit-déjeuner, un déjeuner tôt | Fermées à 14 h et le lundi |
+| **Place de l’Horloge** | Toilettes, carrousel, un verre | L’emplacement se paie |
+| **Place du Palais** | S’asseoir sur les marches | Peu d’ombre l’été |
+| **Berge près du pont** | La dernière photo | Exposée au mistral |
+
+Une voyageuse qui traversait la ville à vélo à 9 h 30 y a vu la meilleure façon de découvrir Avignon par beau temps. La balade suit le même principe : tôt, lentement, avec des arrêts.
+
+---
+
+## Conseils pratiques pour la balade
+
+1. **Partez avant 11 h si vous voulez les Halles.** La première moitié prend plus d’une heure avec les récits.
+2. **Gardez une oreille libre.** Vélos et livreurs partagent les rues étroites.
+3. **Asseyez-vous pour les récits plus longs.** Un banc, une marche ou une fontaine n’est jamais loin.
+4. **Prenez un peu de monnaie** pour les petits étals.
+5. **Gardez une veste pour la fin.** Les dernières étapes sont près du fleuve, là où l’on sent le vent.
+6. **S’il pleut, abritez-vous aux Halles** et reprenez ensuite.
+7. **Levez les yeux aux angles.** Beaucoup de Vierges sont au-dessus du regard.
+8. **Laissez les enfants lancer les récits.** Ils avanceront jusqu’au numéro suivant.
+9. **Enregistrez votre billet du palais sur le téléphone avant d’entrer.** Les murs coupent le réseau.
+
+---
+
 ## Les erreurs à éviter
 
 - **Prendre 1 h 30 pour la durée de la visite.** C’est celle de l’audio. Avec les pauses, comptez une demi-journée.
@@ -125,6 +169,14 @@ Oui, sur un même téléphone, avec des écouteurs partagés ou un doubleur de p
 
 **Peut-on faire la balade en plusieurs fois ?**
 Oui. L’accès dure un an.
+
+---
+
+## Votre première étape
+
+Rien à organiser : téléchargez la balade ce soir, réglez un réveil un peu trop tôt et soyez aux remparts pendant que les volets sont encore clos.
+
+Pour les intérieurs, voyez d’abord les [billets du palais et du pont](/palais-des-papes-tickets/), puis comment tout s’emboîte dans nos [programmes d’un et deux jours](/how-to-visit-avignon/). Vous hésitez entre une personne et des écouteurs ? Nous comparons les deux [sans prétendre que le nôtre gagne toujours](/avignon-guided-vs-self-guided-tour/). Et l’extrait, en haut de cette page, s’écoute avant de décider.
 
 ---
 

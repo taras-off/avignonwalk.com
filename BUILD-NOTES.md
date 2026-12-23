@@ -30,6 +30,10 @@ palais-des-papes.com, avignon-tourisme.com, avignon.fr, orizo.fr, festival-avign
 | August 2027 | New palace prices (last change: 1 August 2026) |
 | November 2027 | Winter hours table for 2027-28, Millevin date |
 
+## Editorial check
+`python3 tools/brief_check.py [lang]` measures every article against the Master Editorial Brief (length, quick answer, intro, tables, tips, mistakes, FAQ, conclusion, sources). EN is the master and meets 1,800+ words; localisations run shorter by house rule.
+`public/img/map-avignon-*.webp`: OpenStreetMap tiles of 23 Dec 2026 with our own numbers. Keep the credit in the caption.
+
 ## Hosting (23 December 2026)
 - Worker `avignonwalk-com` deploys on push to main. Attached by the route `avignonwalk.com/*`, not by a custom domain. The proxied A and CNAME records imported from Namecheap only carry the route and the www redirect: do not delete them without adding the root as a custom domain.
 - NS nile/opal.ns.cloudflare.com set at Namecheap. Always Use HTTPS on. Redirect rule www -> root, 301, query kept. AI crawlers allowed.

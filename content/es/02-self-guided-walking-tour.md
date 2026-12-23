@@ -13,6 +13,8 @@ Casi todos los planos unen el palacio, el puente y la plaza del Reloj, que habr�
 
 La [audioguía de Aviñón](#audio) une las dos mitades en un solo paseo. Sigues el mapa en el móvil y pones cada historia cuando estás en el sitio. Nadie te espera, y nadie te mete prisa delante de una panadería.
 
+Esta página es para ti si te gusta caminar a tu ritmo y saber qué estás mirando. Explica qué incluye el paseo, a qué hora empezar, cómo encajar el palacio y el puente, y qué pequeños detalles pueden estropear una buena mañana. La audioguía la hacemos nosotros, así que también decimos lo que no hace.
+
 ---
 
 ## Qué incluye
@@ -96,6 +98,48 @@ Descárgala en el hotel. Después no usa datos, algo útil si vienes de fuera de
 
 ---
 
+## A quién le gustará, y a quién no
+
+| Tú | Nuestra respuesta sincera |
+|---|---|
+| **Prefieres historias a fechas** | Sí, la guía está escrita así |
+| **Viajas con niños de más de 8 años, más o menos** | Sí, en dos partes y con parada en el mercado |
+| **Solo conoces el palacio** | Sí, casi toda la ruta será nueva |
+| **Quieres charlar y preguntar** | Mejor una visita guiada |
+| **Tienes hora y media en total** | Déjalo esta vez: ve la plaza y el puente |
+
+---
+
+## Dónde hacer una pausa
+
+La ruta tiene un punto medio natural: el mercado es la parada 13 de 23. La primera mitad es del sur tranquilo; la segunda, de las plazas grandes y el río.
+
+| Lugar | Para qué | Ten en cuenta |
+|---|---|---|
+| **Calle de los Tintoreros** | Un café junto al canal | Tranquila antes de las diez, animada por la noche |
+| **Les Halles** | Un segundo desayuno o comer pronto | Cierra a las 14:00 y los lunes |
+| **Plaza del Reloj** | Baños, carrusel, algo de beber | El sitio se paga |
+| **Plaza del palacio** | Sentarte en la escalinata | Poca sombra en verano |
+| **Orilla junto al puente** | La última foto | Expuesta al mistral |
+
+Una viajera que recorrió la ciudad en bici a las 9:30 dijo que era la mejor manera de verla con buen tiempo. El paseo sigue la misma idea: temprano, despacio y con paradas.
+
+---
+
+## Consejos prácticos para el paseo
+
+1. **Sal antes de las 11:00 si quieres mercado.** La primera mitad lleva más de una hora con las historias.
+2. **Deja un oído libre.** Bicis y furgonetas de reparto comparten las calles estrechas.
+3. **Siéntate en las historias más largas.** Casi siempre hay un banco, un escalón o una fuente cerca.
+4. **Lleva algo de efectivo** para los puestos pequeños.
+5. **Guarda una chaqueta para el final.** Las últimas paradas están junto al río, donde se nota el viento.
+6. **Si llueve, refúgiate en el mercado** y sigue después.
+7. **Mira hacia arriba en las esquinas.** Muchas Vírgenes están por encima de la vista.
+8. **Que los niños le den al play.** Así caminan hasta el siguiente número.
+9. **Guarda la entrada del palacio en el móvil antes de pasar.** Los muros cortan los datos.
+
+---
+
 ## Errores que conviene evitar
 
 - **Creer que la visita dura 1,5 h.** Eso dura el audio. Con pausas, medio día.
@@ -127,6 +171,14 @@ Sí, en un mismo móvil, con auriculares compartidos o un duplicador.
 
 **¿Puedo hacer el paseo en varios días?**
 Sí. El acceso dura un año.
+
+---
+
+## Tu primera parada
+
+No hay nada que organizar. Descarga el paseo esta noche, pon el despertador un poco demasiado pronto y plántate en las murallas con las contraventanas todavía cerradas.
+
+Si quieres entrar en los monumentos, mira primero las [entradas del palacio y del puente](/palais-des-papes-tickets/) y luego cómo encaja todo en los [planes de uno y dos días](/how-to-visit-avignon/). ¿Dudas entre una persona y unos auriculares? Comparamos las dos cosas [sin fingir que la nuestra gana siempre](/avignon-guided-vs-self-guided-tour/). Y arriba tienes un fragmento para escuchar antes de decidir.
 
 ---
 

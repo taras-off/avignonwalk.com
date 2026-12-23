@@ -13,6 +13,8 @@ In Avignon bringt früh aufstehen mehr als ein ausgefeilter Plan. Der Markt schl
 
 Die Pläne lassen Zeit zum Schlendern. Wenn Sie unterwegs etwas hören möchten: Unser [Audio-Rundgang durch Avignon](#audio) führt von der Mauer bis zum Fluss, und für Markt, Palast und Mittagessen drücken Sie auf Pause.
 
+Die Seite ist für den ersten Besuch gedacht, ohne Auto und ohne Reisegruppe. Sie erfahren, was in welcher Reihenfolge sinnvoll ist, was Sie bei wenig Zeit weglassen und wie Sie den Tag retten, wenn es regnet, wenn Montag ist oder der Zug Verspätung hat. Die Öffnungszeiten haben wir am 23. Dezember 2026 geprüft. Die Karte weiter unten zeigt, wie nah alles beieinanderliegt.
+
 ---
 
 ## Ein Tag in Avignon, Stunde für Stunde
@@ -32,6 +34,10 @@ Die Pläne lassen Zeit zum Schlendern. Wenn Sie unterwegs etwas hören möchten:
 Das passt von März bis Oktober. Von Anfang November bis Mitte Dezember und von Anfang Januar bis Anfang Februar schließen Palast und Brücke um 17 Uhr. Gehen Sie dann um 13:30 Uhr zur Brücke und vor 14:30 Uhr in den Palast.
 
 *Das Kombiticket gilt auch am nächsten Tag. Wird der Nachmittag zu lang, verschieben Sie die Brücke auf den Morgen.*
+
+---
+
+<figure class="map"><img src="/img/map-avignon-1000.webp" srcset="/img/map-avignon-640.webp 640w, /img/map-avignon-1000.webp 1000w" sizes="(max-width:760px) 100vw, 720px" width="1000" height="920" loading="lazy" alt="Karte der Innenstadt von Avignon mit nummerierten Sehenswürdigkeiten"><figcaption>1 Papstpalast · 2 Pont d’Avignon · 3 Kathedrale und Rocher des Doms · 4 Petit Palais · 5 Place de l’Horloge · 6 Les Halles · 7 Rue des Teinturiers · 8 Musée Calvet · 9 Musée Lapidaire · A Bahnhof Avignon Centre · B Porte de l’Oulle (Bus 20) · C der Postkartenblick auf Barthelasse. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></figcaption></figure>
 
 ---
 
@@ -76,9 +82,12 @@ Französische Küchen halten feste Zeiten. Eine Gruppe, die erst gegen 14 Uhr su
 
 Das haben Reisende bezahlt:
 
-- Frühstück im Touristencafé: etwa 11 €, und es war gut;
-- Mittagessen für zwei am Palastplatz, Steaks und Getränke: 70 €;
-- Hauptgerichte am Abend in der Altstadt: 25–30 €.
+| Mahlzeit | Bezahlt | Ihr Urteil |
+|---|---|---|
+| **Frühstück im Touristencafé** | Etwa 11 € | Gut |
+| **Mittagessen für zwei am Palastplatz**, Steaks und Getränke | 70 € | Ein Steak gut, das andere zäh |
+| **Hauptgericht am Abend in der Altstadt** | 25–30 € | Teuer, aber die Foie gras war hervorragend |
+| **Käseteller** | 18 € | Dasselbe Restaurant |
 
 Am günstigsten frühstücken Sie in der Bäckerei, oft allerdings ohne Tische. Als lokale Süßigkeit fragen Sie nach **Papalines**, kleinen rosa Pralinen mit Oreganolikör. Sie schmecken besser, als es klingt.
 
@@ -110,6 +119,37 @@ Der Palast hat dicke Mauern, aber keine Klimaanlage.
 
 ---
 
+## Wenn der Plan nicht aufgeht
+
+Pläne scheitern meist auf dieselbe Weise. Auf diese Fälle können Sie sich vorbereiten.
+
+| Was passiert | Was Sie tun |
+|---|---|
+| **Der Zug kommt zwei Stunden zu spät** | Süden auslassen, essen, Palast, Brücke zum Schluss |
+| **Um elf fängt es an zu regnen** | Vormittags in den Palast, nachmittags in die Gassen |
+| **Die Markthalle ist zu** | Picknick vom Bäcker im Park Agricol Perdiguier |
+| **Am Palast steht eine Schlange** | Zuerst auf die Brücke, das Kombiticket gilt für beides |
+| **Der Felsengarten ist abgesperrt** | Den Ausblick vom Pont Daladier nehmen |
+| **Um drei können alle nicht mehr** | Die freien Museen haben Sitzplätze, und niemand prüft, wie viel Sie angesehen haben |
+
+Das Kombiticket hilft, weil es zwei Tage gilt. Ein Hotel innerhalb der Mauern ebenso: Eine halbe Stunde Ruhe am Nachmittag bringt mehr als eine weitere Sehenswürdigkeit.
+
+---
+
+## Praktische Tipps für den Tag
+
+1. **Wählen Sie Ihren Mittagstisch bis 12:30 Uhr.** Zwischen zwei und sieben sind viele Küchen geschlossen.
+2. **Leihen Sie bei warmem Wetter ein Rad.** Eine Reisende fand die Stadt gerade groß genug dafür.
+3. **Holen Sie Kaffee und Gebäck getrennt.** Bäckereien haben oft keine Tische.
+4. **Probieren Sie Fougasse,** das Fladenbrot mit Oliven, Zwiebeln oder Sardellen. Es übersteht einen Tag in der Tasche.
+5. **Nehmen Sie einen Kinderwagen mit großen Rädern.** Kleine rattern auf dem Pflaster.
+6. **Tragen Sie im Sommer Wasser bei sich** und füllen Sie vor dem Palast nach.
+7. **Lassen Sie das Auto draußen.** Von den kostenlosen Parkplätzen fahren montags bis samstags Pendelbusse.
+8. **Beginnen Sie mit zwei Worten Französisch.** Reisende beschreiben die Leute als freundlich und schnell mit der Übersetzungs-App zur Hand.
+9. **Gehen Sie abends noch einmal los.** Der Palastplatz ist beleuchtet, kostenlos und außerhalb des Sommers meist still.
+
+---
+
 ## Fehler, die Sie vermeiden können
 
 - **Erst der Palast, dann der Markt.** Der ist dann zu.
@@ -136,6 +176,14 @@ Essen, eine Weinbar, der beleuchtete Palastplatz und im Sommer abendliche Palast
 
 **Ist der Sonntag ein guter Tag?**
 Ja. Museen, Markt, Palast und Brücke sind geöffnet. Nur einige Busse fehlen.
+
+---
+
+## Machen Sie Ihren eigenen Tag daraus
+
+Ein guter Tag in Avignon enthält eine Sehenswürdigkeit mit Eintritt, ein langes Essen und mindestens eine falsche Abzweigung. Haben Sie alle drei, war es richtig.
+
+Prüfen Sie als Nächstes [Preise und Öffnungszeiten](/palais-des-papes-tickets/) für Ihr Datum und wählen Sie [die Orte, die Sie wirklich reizen](/things-to-see-in-avignon/). Wenn Sie Begleitung möchten, die nie zu schnell geht, nehmen Sie den [Audio-Rundgang](/avignon-self-guided-walking-tour/). Er läuft in dieselbe Richtung wie der Tagesplan und wartet, während Sie essen.
 
 ---
 

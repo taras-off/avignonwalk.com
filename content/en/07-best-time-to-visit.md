@@ -13,6 +13,8 @@ There is no bad month for Avignon, but there are bad surprises. People arrive in
 
 The stones look good in any season. With the [audio walk](#audio) you can also choose your own hour, which in July matters more than the choice of month.
 
+This page helps you choose a month, and then an hour. You will find the weather, the crowds, the dates of the 2027 festival, the truth about lavender, and what closes in winter. We checked the dates with the organisers and the opening hours with the sights themselves, and we say so where nobody has reliable figures. If you only want the short version, read the table and the quiet hours.
+
 ---
 
 ## Month by month
@@ -109,6 +111,63 @@ A traveller who walked into Millévin by accident found a costumed parade of win
 
 ---
 
+## Which day of the week?
+
+The month gets all the attention, but the weekday changes more than you would think.
+
+| Day | For | Against |
+|---|---|---|
+| **Monday** | Palace and bridge are open, lanes are calm | Museums, cathedral and Les Halles are closed |
+| **Tuesday–Wednesday** | Everything is open | Nothing serious |
+| **Thursday** | Morning market in Villeneuve | – |
+| **Saturday** | Extra market on Place des Carmes, 8:00–13:00 | Busiest shopping streets |
+| **Sunday** | Museums and Les Halles are open | Fewer buses, some shops closed |
+
+If you can choose freely, come on a Tuesday or a Thursday.
+
+---
+
+## What to pack, season by season
+
+| Season | Bring | Because |
+|---|---|---|
+| **Winter** | Hat, scarf, warm socks | Wind outside, no heating in the palace |
+| **Spring** | Layers and a windproof jacket | A sunny square and a windy bridge on the same morning |
+| **Summer** | Sun hat, water bottle, small umbrella, insect repellent | Heat, sudden rain, mosquitoes on patios |
+| **Autumn** | Light jacket, shoes that can get wet | October showers |
+
+---
+
+## What to book, and how early
+
+Avignon is relaxed for ten months of the year and merciless for one.
+
+| What | In July | Rest of the year |
+|---|---|---|
+| **Hotel inside the walls** | Several months ahead | A few weeks; earlier for Easter and long weekends |
+| **Festival tickets** | As soon as booking opens after the programme in April | – |
+| **Palace** | Online, before you travel | Online in season, on the day in winter |
+| **TGV** | As early as you can | Two to three weeks usually still leaves a choice |
+| **Lavender or wine tour** | A week or more | A few days |
+
+These lead times are our advice, not official rules. For the festival, the dates on [festival-avignon.com](https://festival-avignon.com/en) and the [Off festival's site](https://www.festivaloffavignon.com/) are the ones that count.
+
+---
+
+## Practical tips by season
+
+1. **In summer, sleep after lunch.** One traveller at 35 °C gave up on walking in the sun and came out again in the evening.
+2. **In July, sit near the door** in small theatres. Some halls get very hot.
+3. **Pick a show in another language.** Several have French and English surtitles.
+4. **In winter, ask your host how the flat is heated.** An air conditioner on warm is not the same as a radiator.
+5. **In spring, choose a sunny pitch if you camp.** The shady ones that everybody wants in August are cold in April.
+6. **Come through on the third Thursday of November** if you like young wine and winegrowers in costume.
+7. **Cycle against the mistral first.** Then it pushes you home.
+8. **Check the clock change.** From late October it is dark by about half past five.
+9. **Come to the festival by train.** The gates of the old town are closed to cars from noon.
+
+---
+
 ## Mistakes to avoid
 
 - **Booking July without checking the festival.** Prices and noise go up together.
@@ -136,6 +195,17 @@ Average July highs are 31–32 °C, and days above 35 °C happen.
 
 **Does the Rocher des Doms close in winter?**
 It keeps shorter hours. In 2026–27 parts of it are also closed for renovation.
+
+**When does lavender bloom near Avignon?**
+Plan for mid-July. It varies with altitude and weather, and early June is too soon.
+
+---
+
+## Pick your week
+
+If you still hesitate, take the second half of May or the middle of September and stop reading. You will have warm evenings, long palace hours and a table outside.
+
+Then sort out the practical side: [trains and parking](/how-to-get-to-avignon/) first, [tickets](/palais-des-papes-tickets/) second, a [plan for the day](/how-to-visit-avignon/) last. Whatever month you choose, keep one early morning free. That is when Avignon belongs to the people who are awake, and when [the audio walk](/avignon-self-guided-walking-tour/) is at its best.
 
 ---
 

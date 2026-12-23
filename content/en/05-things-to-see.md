@@ -13,6 +13,8 @@ Avignon's two famous sights stand at the northern edge of the old town, and the 
 
 Most of these places have no useful sign outside. The [self-guided audio walk](#audio) passes most of them and explains what happened there, from €9.99 for the whole town. The practical part is below.
 
+The page is for travellers who want to choose, not tick boxes. For every place you get the cost, the closing day, the time it takes and a reason to go or not to go. We put the paid sights first because they need planning, and the free ones after them because they are what people tend to remember. A map with numbers follows the overview table.
+
 ---
 
 ## Avignon sights at a glance
@@ -30,6 +32,8 @@ Most of these places have no useful sign outside. The [self-guided audio walk](#
 
 *Prices and closing days checked on 23 December 2026.*
 
+<figure class="map"><img src="/img/map-avignon-1000.webp" srcset="/img/map-avignon-640.webp 640w, /img/map-avignon-1000.webp 1000w" sizes="(max-width:760px) 100vw, 720px" width="1000" height="920" loading="lazy" alt="Map of central Avignon with the main sights numbered"><figcaption>1 Palais des Papes · 2 Pont d’Avignon · 3 cathedral and Rocher des Doms · 4 Petit Palais · 5 Place de l’Horloge · 6 Les Halles · 7 Rue des Teinturiers · 8 Musée Calvet · 9 Musée Lapidaire · A Avignon Centre station · B Porte de l’Oulle (bus 20) · C the postcard view on Barthelasse. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></figcaption></figure>
+
 ---
 
 ## 1. Palais des Papes
@@ -44,7 +48,7 @@ Inside there are 25 rooms: halls made for hundreds of guests, the pope's bedroom
 
 ## 2. Pont d'Avignon
 
-Its real name is Pont Saint-Bénézet. It once crossed both arms of the Rhône on about 22 arches, over 900 metres. The river kept taking pieces, the city kept paying for repairs, and in the 17th century people gave up. Four arches are left, with a small chapel halfway along.
+Its real name is Pont Saint-Bénézet. It once crossed both arms of the Rhône on about 22 arches, over 900 metres. [UNESCO](https://whc.unesco.org/en/list/228) lists it together with the palace and the cathedral. The river kept taking pieces, the city kept paying for repairs, and in the 17th century people gave up. Four arches are left, with a small chapel halfway along.
 
 It is about four metres wide, and it bends. Nobody can have danced in a very large circle up there.
 
@@ -66,7 +70,15 @@ A garden on the rock above the river, with ducks, shade, a sundial and views ove
 
 **Works:** part of it reopened on 28 February 2026. A second phase is planned from September 2026 to June 2027 and affects the ramps and the viewpoint. You may find fences. Dogs are not allowed.
 
-If the terrace is closed, the palace roof and the Barthelasse riverbank give you the same landscape from other angles.
+If the terrace is closed, you have alternatives.
+
+| Viewpoint | What you see | Cost | Best light |
+|---|---|---|---|
+| **Barthelasse riverbank** | Bridge, palace and walls together | Free | Late afternoon |
+| **Daladier bridge** | The city from the water side | Free | Late afternoon |
+| **Palace terrace** | Roofs, the Rhône, the gilded Virgin | Palace ticket | Any clear day |
+| **Pont d'Avignon** | Ramparts and river, close up | €6 | Morning |
+| **Villeneuve-lès-Avignon** | The whole skyline from a distance | Free | Evening |
 
 ---
 
@@ -114,7 +126,15 @@ A small Gothic church on a small square, a few steps from the shops. Stop for th
 
 Calvet is an 18th-century mansion with paintings, sculpture and a little of everything a wealthy doctor thought worth collecting. Lapidaire shows ancient sculpture in a former Jesuit chapel on Rue de la République, which makes it the easiest free museum to drop into.
 
-Both are free and closed on Monday, with the same winter and summer hours as the Petit Palais.
+Not sure which free museum to choose?
+
+| Museum | Choose it for | Time |
+|---|---|---|
+| **Petit Palais** | Medieval and early Renaissance Italian painting | 1 h |
+| **Calvet** | A mansion with a bit of everything | 45–60 min |
+| **Lapidaire** | Greek, Roman and Gallic sculpture in a baroque chapel | 30–45 min |
+
+All three are free and closed on Monday, with the same winter and summer hours.
 
 ---
 
@@ -150,6 +170,35 @@ Give it half a day. The market is on Thursday morning.
 
 ---
 
+## Which sights suit you
+
+| If you like | Start with | Then |
+|---|---|---|
+| **History** | The palace, with a guide | Villeneuve's fort and charterhouse |
+| **Art** | Petit Palais | The frescoes in the palace chapels |
+| **Food** | Les Halles before noon | Dinner off Rue des Teinturiers |
+| **Photography** | Barthelasse at the end of the day | Rue des Teinturiers in the morning |
+| **Travelling with children** | The bridge and the carousel | Counting corner statues |
+| **Doing it for free** | Walls, cathedral, market | Any municipal museum |
+
+One traveller who had come for the festival described a private visit to the archives kept inside the palace, with two kilometres of shelves in the first chapel of Benedict XII. You won't see that on a normal ticket. It is a useful reminder that the building is still at work.
+
+---
+
+## Practical tips for sightseeing
+
+1. **Do the south in the morning and the north in the afternoon.** The market decides this for you.
+2. **Go to the cathedral before noon or after 14:30.** It closes for lunch.
+3. **Come to the market on Saturday** if you enjoy cooking: that is when demonstrations are usually held.
+4. **Talk to the stallholders.** One visitor learned more from them than from the labels.
+5. **Walk around the palace, not only into it.** The narrow lane behind it shows how high the walls are.
+6. **Use the Lapidaire as a rain stop.** It is on the main street and free.
+7. **Take the photo of the bridge from the far bank.** From the near side you mostly get the road.
+8. **Leave Mont Ventoux for a windy day.** That is when the air is clearest.
+9. **Check the garden before you climb.** The [tourist office](https://avignon-tourisme.com/en/) posts closures.
+
+---
+
 ## Mistakes to avoid
 
 - **Seeing only the northern end.** The south is where the city gets personal.
@@ -175,6 +224,14 @@ No, but you can follow them on the outside and pass through the old gates.
 
 **What is there to see near Avignon?**
 Villeneuve-lès-Avignon across the river, Arles by train, and the Pont du Gard, Châteauneuf-du-Pape and the Luberon by car or tour.
+
+---
+
+## Which one first?
+
+If you can only choose one place, choose by mood. The palace is for a morning with energy, Rue des Teinturiers for an afternoon without a plan, and the riverbank for the last hour of light. None of them needs you to have seen the others.
+
+To turn the list into a day, open the [hour-by-hour plans](/how-to-visit-avignon/). For the two paid sights, look at the [tickets and opening hours](/palais-des-papes-tickets/). And if you catch yourself in front of a building wondering who on earth had it built, that is exactly the moment [our audio walk](/avignon-self-guided-walking-tour/) was made for.
 
 ---
 

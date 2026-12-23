@@ -13,6 +13,8 @@ Avignon is simple to reach and slightly tricky for the last six kilometres. Two 
 
 When you arrive at Centre, the old town begins across the road, and so does our [audio walk through Avignon](#audio): the first stop is at the walls, a couple of minutes from the platform.
 
+This page is for anyone arriving by train, car, bike or river cruise. It covers journey times, the difference between the two stations, the last departures in the evening, what parking costs in and out of season, and where to leave a suitcase. If you are only changing trains, the box near the end tells you whether a quick look at the city is realistic. We checked timetables and fares with [Orizo](https://www.orizo.fr/) and the [tourist office](https://avignon-tourisme.com/en/) on 23 December 2026.
+
 ---
 
 ## Travel times to Avignon
@@ -74,7 +76,7 @@ In July and August the underground car parks cost more: €3.20 for an hour and 
 
 **On Sunday** the Piot shuttle has no regular service. Cross the Daladier bridge on foot; you get the best view of the city as a bonus. **Height limit:** 1.90 m in the underground car parks, so vans and roof boxes stay out.
 
-Street parking inside the walls is paid from 9:00 to 19:00, Monday to Saturday, for a maximum of four hours. Early birds win here: one driver who arrived around 8:00 parked without circling.
+Street parking inside the walls is paid from 9:00 to 19:00, Monday to Saturday, for a maximum of four hours. If you drive to the flea market in Villeneuve, across the river, come early: one visitor arrived around 8:00 and still found a good space.
 
 During the festival, roads and gates into the old town close to cars from 12:00 to 2:00.
 
@@ -114,6 +116,60 @@ Do not drag a suitcase to the palace square and hope. The cobbles alone will cha
 
 ---
 
+## Arriving late, early or on a Sunday
+
+Most problems at Avignon TGV have to do with the clock. When we went through the timetables for this page, bus 10 turned out to have no Sunday service at all. That is the kind of detail you want to know before you land on the platform.
+
+| You arrive | Best way into town | Plan B |
+|---|---|---|
+| **Weekday, daytime** | Whichever leaves first: train, bus 20 or bus 10 | Taxi |
+| **Saturday** | Bus 20 or the train | Bus 10, about every 50 minutes |
+| **Sunday** | Bus 20 or the train | Taxi |
+| **After 20:00** | Shuttle train | Taxi |
+| **After about 22:00** | Taxi, booked in advance | A hotel near the TGV station |
+| **1 May** | Train or taxi | Bus 20 does not run |
+
+---
+
+## What the last leg costs for two
+
+| Way into town | For two adults, one way |
+|---|---|
+| **Bus 10 or 20** | €2.80 |
+| **Shuttle train** | About €6.60 |
+| **P+R Italiens or Piot with shuttle** | Free |
+| **Palace car park, three hours** | €7.20, or €8.40 in July and August |
+
+Two bus tickets each way come to €5.60. If you will take more buses the same day, two 24-hour passes cost €7. Nobody needs a transport pass to see the old town itself; you will be walking.
+
+---
+
+## Train or car?
+
+| | Train | Car |
+|---|---|---|
+| **For Avignon alone** | Better: you walk everywhere | A burden you pay to park |
+| **For Arles, Marseille, Nîmes** | Good regional trains | Similar time, plus parking |
+| **For the Luberon and lavender** | Hard without a tour | The most freedom |
+| **During the festival** | Clearly better | Gates closed from 12:00 to 2:00 |
+
+A good compromise is to come by train, see Avignon on foot, and rent a car only on the day you leave for the villages. The TGV station is the practical place to pick one up.
+
+---
+
+## Practical tips for the journey
+
+1. **Leave a margin with bus 20.** The traveller who recommends it also warns that it can run late.
+2. **Buy a 24-hour pass** if you plan three or more bus rides. It costs €3.50.
+3. **Get the camera out on the Daladier bridge.** It is the best free arrival in town.
+4. **Note where you parked.** The Italiens car park has 1,600 spaces, and they look alike.
+5. **Travel with your tickets saved offline.** Reception at the platform is not guaranteed.
+6. **Measure the roof box before you leave home.** Underground means 1.90 m.
+7. **Take the evening rate if you only come for dinner.** Underground parking costs €2 from 19:00 to 1:00 outside July and August.
+8. **Drop your bags first.** The lockers are on the way from Centre station to the main street.
+
+---
+
 ## Mistakes to avoid
 
 - **Booking a hotel "at the station" without checking which one.**
@@ -142,6 +198,20 @@ Yes, about 15 minutes from Avignon Centre along Cours Jean Jaurès and Rue de la
 
 **Is there a direct train from Paris to Avignon?**
 Yes. TGVs take about 2 h 40, and most stop at Avignon TGV.
+
+**How late can I get from Avignon TGV to the centre?**
+The last shuttle train leaves at roughly 21:45 to 22:15, depending on the day. Bus 20 stops around 20:00. Later than that, book a taxi.
+
+**Does Avignon have an airport?**
+Yes, but without scheduled flights. Use Marseille, Nîmes or Montpellier.
+
+---
+
+## You are nearly there
+
+Getting to Avignon takes one decision: which station. After that, everything is within walking distance, and the city walls are the best welcome sign a town ever built.
+
+Before you travel, look at the [opening hours](/palais-des-papes-tickets/) so that the train and the palace agree, and choose a [plan for one or two days](/how-to-visit-avignon/). If you arrive at Centre with an hour to spare, start [the audio walk](/avignon-self-guided-walking-tour/) right there. The first story is about the walls in front of you.
 
 ---
 

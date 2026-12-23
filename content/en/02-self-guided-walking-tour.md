@@ -13,6 +13,8 @@ Most walking maps of Avignon connect the palace, the bridge and Place de l'Horlo
 
 The [Avignon audio guide](#audio) links the two halves into one walk. You follow an offline map on your phone and start each story when you are standing in the right place. Nobody waits for you, and nobody hurries you past a bakery.
 
+This page is for you if you like walking at your own pace and want to know what you are looking at. It explains what the walk includes, when to start, how to fit the palace and the bridge around it, and which small things can spoil a good morning. We make the guide ourselves, so we also say what it does not do. The walk is meant for a first or second visit to the city.
+
 ---
 
 ## What you get
@@ -97,6 +99,48 @@ Download at the hotel, not at the first stop. The guide then needs no mobile dat
 
 ---
 
+## Who will enjoy it, and who won't
+
+| You | Our honest answer |
+|---|---|
+| **Like stories more than dates** | Yes, that is how the guide is written |
+| **Travel with children over about eight** | Yes, in two halves with a stop at the market |
+| **Have only been to the palace before** | Yes, most of the route will be new |
+| **Want to discuss and ask questions** | Take a guided tour |
+| **Have ninety minutes in total** | Skip it this time, see the square and the bridge |
+
+---
+
+## Where to take a break on the way
+
+The route has a natural middle. You reach the market at stop 13 of 23, so the first half belongs to the quiet south and the second to the grand squares and the river. That makes it easy to split.
+
+| Place | Good for | Keep in mind |
+|---|---|---|
+| **Rue des Teinturiers** | Coffee beside the canal | Quiet before ten, lively in the evening |
+| **Les Halles** | A second breakfast or an early lunch | Closes at 14:00, shut on Monday |
+| **Place de l'Horloge** | Toilets, carousel, a drink | You pay for the location |
+| **Palace square** | Sitting on the steps | Little shade in summer |
+| **Riverbank by the bridge** | The last photograph | Exposed when the mistral blows |
+
+One visitor who cycled through town at half past nine in the morning called it the best way to see Avignon in warm weather. The walk works on the same principle: early, slowly, with stops.
+
+---
+
+## Practical tips for the walk
+
+1. **Set out by 11:00 if you want the market.** The first half takes over an hour with the stories, and the stalls close at 14:00.
+2. **Leave one ear free.** Delivery vans and bikes share the narrow streets.
+3. **Sit down for the longer stories.** There is nearly always a bench, a step or a fountain nearby.
+4. **Carry a little cash.** Small market stalls are faster with coins.
+5. **Take a layer for the end.** The last stops are close to the river, and that is where you feel the wind.
+6. **If it rains, use the market as a shelter.** Pause the walk and carry on when it stops.
+7. **Look up at corners.** Many of the statues of the Virgin are above eye level.
+8. **Let children press play.** It keeps them walking to the next number.
+9. **Save your palace ticket on the phone before you go in.** The walls block mobile data.
+
+---
+
 ## Mistakes to avoid
 
 - **Treating 1.5 hours as the length of the visit.** That is the audio. The walk with breaks is half a day.
@@ -128,6 +172,14 @@ You can listen together on one phone, with a shared pair of earphones or a split
 
 **Can I use it on another day?**
 Yes. Access lasts a year, so you can split the walk or repeat it.
+
+---
+
+## Your first stop
+
+You don't have to plan this walk. Download it tonight, set an alarm that is slightly too early, and be at the city walls while the shutters are still closed. The rest is a matter of pressing play.
+
+If you want to go inside as well, sort out the [palace and bridge tickets](/palais-des-papes-tickets/) first, then see how the hours fit together in our [plans for one and two days](/how-to-visit-avignon/). Still not sure whether you prefer a person or a pair of earphones? We compare both [without pretending ours always wins](/avignon-guided-vs-self-guided-tour/). You can listen to a sample at the top of this page before you decide.
 
 ---
 

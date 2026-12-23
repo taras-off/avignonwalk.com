@@ -13,6 +13,8 @@ Arriver à Avignon est facile ; les six derniers kilomètres le sont un peu moi
 
 En sortant de la gare Centre, la vieille ville commence de l’autre côté de la rue, et notre [balade audio dans Avignon](#audio) aussi : la première étape est aux remparts, à deux minutes du quai.
 
+Cette page vaut pour tous : train, voiture, vélo ou croisière. Vous y trouverez les temps de trajet, la différence entre les deux gares, les derniers départs du soir, le prix des parkings selon la saison et où laisser une valise. Horaires et tarifs vérifiés auprès d'[Orizo](https://www.orizo.fr/) et de l'[office de tourisme](https://avignon-tourisme.com/informations-pratiques/ou-se-garer-a-avignon/) le 23 décembre 2026.
+
 ---
 
 ## Temps de trajet
@@ -74,7 +76,7 @@ En juillet et août, les parkings souterrains sont plus chers : au palais, 3,20
 
 **Le dimanche**, pas de navette régulière à Piot : traversez le pont Daladier à pied, avec la plus belle vue sur la ville en prime. **Hauteur :** 1,90 m maximum en souterrain. Fourgons et coffres de toit, passez votre chemin.
 
-Dans la rue, intra-muros, c’est payant de 9 h à 19 h du lundi au samedi, quatre heures au plus. Un conducteur arrivé vers 8 h s’est garé sans tourner.
+Dans la rue, intra-muros, c’est payant de 9 h à 19 h du lundi au samedi, quatre heures au plus. Si vous allez en voiture à la brocante de Villeneuve, sur l’autre rive, venez tôt : arrivée vers 8 h, une visiteuse y a encore trouvé une bonne place.
 
 Pendant le Festival, les portes et les rues du centre ferment aux voitures de 12 h à 2 h.
 
@@ -113,6 +115,60 @@ Une valise à roulettes sur les pavés de la place du Palais ? Une fois suffit.
 
 ---
 
+## Arriver tard, tôt ou un dimanche
+
+À la gare TGV, presque tous les ennuis sont une affaire d’heure. En épluchant les horaires pour cette page, nous avons constaté que le bus 10 ne circule pas du tout le dimanche. Mieux vaut le savoir avant d’être sur le quai.
+
+| Vous arrivez | Le mieux | Sinon |
+|---|---|---|
+| **En semaine, en journée** | Le premier qui part : train, bus 20 ou 10 | Taxi |
+| **Le samedi** | Bus 20 ou train | Bus 10, toutes les 50 minutes environ |
+| **Le dimanche** | Bus 20 ou train | Taxi |
+| **Après 20 h** | Navette ferroviaire | Taxi |
+| **Après 22 h environ** | Taxi, réservé à l’avance | Un hôtel près de la gare TGV |
+| **Le 1er mai** | Train ou taxi | Le bus 20 ne circule pas |
+
+---
+
+## Ce que coûte le dernier tronçon à deux
+
+| Pour entrer en ville | Deux adultes, aller simple |
+|---|---|
+| **Bus 10 ou 20** | 2,80 € |
+| **Navette ferroviaire** | Environ 6,60 € |
+| **P+R Italiens ou Piot avec navette** | Gratuit |
+| **Parking du Palais, trois heures** | 7,20 €, ou 8,40 € en juillet-août |
+
+L’aller-retour en bus revient à 5,60 € pour deux. Si vous prenez d’autres bus le même jour, deux pass 24 heures coûtent 7 €.
+
+---
+
+## Train ou voiture ?
+
+| | Train | Voiture |
+|---|---|---|
+| **Pour Avignon seule** | Mieux : tout se fait à pied | Un poids que l’on paie pour garer |
+| **Pour Arles, Marseille, Nîmes** | De bons TER | Durée comparable, parking en plus |
+| **Pour le Luberon et la lavande** | Difficile sans excursion | La plus grande liberté |
+| **Pendant le Festival** | Nettement mieux | Portes fermées de 12 h à 2 h |
+
+Un bon compromis : venir en train, voir Avignon à pied et ne louer une voiture que le jour où vous partez pour les villages.
+
+---
+
+## Conseils pratiques pour le trajet
+
+1. **Gardez une marge avec le bus 20.** La voyageuse qui le recommande prévient aussi qu’il peut avoir du retard.
+2. **Prenez le pass 24 heures** à partir de trois trajets. Il coûte 3,50 €.
+3. **Sortez l’appareil photo sur le pont Daladier.** C’est la plus belle arrivée gratuite.
+4. **Notez où vous êtes garé.** Le parking des Italiens compte 1 600 places qui se ressemblent.
+5. **Enregistrez vos billets hors ligne.**
+6. **Mesurez le coffre de toit avant de partir.** En souterrain, c’est 1,90 m.
+7. **Pour un dîner, profitez du tarif de soirée :** 2 € de 19 h à 1 h, hors juillet et août.
+8. **Déposez les bagages d’abord.** Les casiers sont sur le chemin entre la gare Centre et la rue principale.
+
+---
+
 ## Les erreurs à éviter
 
 - **Réserver un hôtel « à la gare » sans vérifier laquelle.**
@@ -141,6 +197,17 @@ Oui, en une quinzaine de minutes depuis Avignon Centre, par le cours Jean-Jaurè
 
 **Y a-t-il un train direct Paris–Avignon ?**
 Oui, environ 2 h 40, le plus souvent jusqu’à Avignon TGV.
+
+**Jusqu’à quelle heure peut-on rejoindre le centre depuis la gare TGV ?**
+La dernière navette part entre 21 h 45 et 22 h 15 environ, selon les jours. Le bus 20 s’arrête vers 20 h. Plus tard, réservez un taxi.
+
+---
+
+## Vous y êtes presque
+
+Venir à Avignon demande une seule décision : quelle gare. Ensuite tout se fait à pied, et des remparts font un très bon panneau de bienvenue.
+
+Avant de partir, regardez les [horaires du palais](/palais-des-papes-tickets/) pour qu’ils s’accordent avec ceux du train, et choisissez un [programme d’un ou deux jours](/how-to-visit-avignon/). Si vous arrivez à Centre avec une heure devant vous, commencez [la balade audio](/avignon-self-guided-walking-tour/) tout de suite : le premier récit parle des murs qui sont devant vous.
 
 ---
 

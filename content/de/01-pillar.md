@@ -13,6 +13,8 @@ Das Lied von der Brücke in Avignon kennt in Frankreich jedes Kind. Warum sie mi
 
 Dieser Reiseführer ist für alle, die etwas mehr möchten: welches Ticket sinnvoll ist, was gerade wegen Bauarbeiten geschlossen ist, wann die Gassen leer werden und was andere Reisende gern vorher gewusst hätten. Die Geschichten dazu erzählt unser [Audio-Rundgang durch Avignon](#audio). Er beginnt an der Stadtmauer beim Bahnhof und endet an der Brücke: 23 Stationen, eine Offline-Karte und rund anderthalb Stunden Audio, das Sie selbst starten.
 
+Sie erfahren auch, was Prospekte gern weglassen: warum der Montag schwierig ist, welche Parkplätze nichts kosten und wo die [offiziellen Öffnungszeiten](https://palais-des-papes.com/) von älteren Artikeln abweichen.
+
 ---
 
 ## Avignon auf einen Blick
@@ -37,7 +39,7 @@ Dieser Reiseführer ist für alle, die etwas mehr möchten: welches Ticket sinnv
 
 1309 ließ sich ein Papst hier nieder statt in Rom. Seine Nachfolger blieben einen großen Teil des 14. Jahrhunderts, und eine mittelgroße Stadt am Fluss musste plötzlich einen Hof unterbringen, dazu Bankiers, Juristen und alle, die etwas von ihnen wollten. Fast alles, was Sie heute besichtigen, entstand in dieser Eile.
 
-Das Ergebnis liegt dicht beisammen: der größte gotische Palast der Welt, eine Kathedrale, eine abgebrochene Brücke und ein Felsengarten, nur wenige Minuten voneinander entfernt, umgeben von einer Mauer, die Sie noch umrunden können. Seit 1995 gehört das Ensemble zum UNESCO-Welterbe.
+Das Ergebnis liegt dicht beisammen: der größte gotische Palast der Welt, eine Kathedrale, eine abgebrochene Brücke und ein Felsengarten, nur wenige Minuten voneinander entfernt, umgeben von einer Mauer, die Sie noch umrunden können. Seit 1995 gehört das Ensemble zum [UNESCO-Welterbe](https://whc.unesco.org/en/list/228).
 
 Deswegen kommen die meisten:
 
@@ -190,7 +192,9 @@ Nein. Der Guide ist ein eigenes Produkt von TouringBee: 9,99 €, ein Jahr gült
 
 ## Weiterlesen
 
-Wählen Sie die Seite, die zu Ihrer nächsten Frage passt.
+Sie wissen jetzt mehr über Avignon als die meisten, die hier aus dem Zug steigen. Wählen Sie einen Tag, der kein Montag ist, entscheiden Sie zwischen einem und zwei Tagen und nehmen Sie das Kombiticket. Den Rest erledigt die Stadt, vor allem frühmorgens, wenn die Gassen leer sind und die Bäckereien nicht.
+
+Palast und Brücke erzählen, was Päpste und Baumeister hier getan haben. Für das, was in den Straßen dazwischen geschah, nehmen Sie [unseren Audio-Rundgang](#audio) mit. Oder öffnen Sie die Seite, die zu Ihrer nächsten Frage passt.
 
 - [Papstpalast und Brücke: Tickets und Zeiten](/palais-des-papes-tickets/)
 - [Avignon besuchen: Pläne nach Stunden](/how-to-visit-avignon/)

@@ -13,6 +13,8 @@ I due siti sono gestiti insieme e distano pochi minuti. Scegliere il biglietto �
 
 Il biglietto apre la porta, ma non spiega la città intorno. Per quello c'è la nostra [audioguida di Avignone](#audio), 9,99 € per tutto il centro storico. Non include gli ingressi e non commenta le sale del palazzo.
 
+Qui trovi i prezzi, gli orari di tutto il 2027, una tabella che mostra quando conviene il City Pass e una risposta sincera sul ponte. C'è anche un avviso per le famiglie con passeggino, perché l'informazione data in biglietteria non è sempre stata giusta. I prezzi sono quelli ufficiali, con la data del controllo.
+
 ---
 
 ## I prezzi
@@ -95,6 +97,39 @@ Se un vecchio articolo parla di un tablet all'ingresso, descrive il sistema prec
 
 ---
 
+## Due ore nel palazzo: come usarle
+
+Venticinque sale sembrano tante. Alcune si vedono in un minuto, altre valgono da sole il biglietto.
+
+| Parte della visita | Tempo | Perché |
+|---|---|---|
+| **I grandi saloni** | 20–25 min | Le dimensioni di una corte di centinaia di persone |
+| **Cappelle di San Marziale e San Giovanni** | 20 min | Gli affreschi di Matteo Giovannetti |
+| **Camera del papa e camera del Cervo** | 20 min | Uccelli, viti e scene di caccia dipinti |
+| **Grande Cappella** | 10–15 min | Una chiesa dentro un palazzo |
+| **Terrazza** | 15 min | Tetti, fiume e la Vergine dorata |
+| **Giardini** | 15 min | Compresi nel biglietto e spesso dimenticati |
+
+*È il nostro modo di dividere due ore, non una durata ufficiale.*
+
+Controllando i prezzi ci ha sorpreso una cosa: la parte più lunga del dépliant del pass, i musei, è proprio quella che non si paga mai. Anche l'[ufficio turistico](https://avignon-tourisme.com/en/) li elenca a parte. Prima di entrare, la [scheda dell'UNESCO](https://whc.unesco.org/en/list/228) è una buona lettura breve.
+
+---
+
+## Consigli pratici per la visita
+
+1. **Entra all'apertura, o due ore e mezza prima della chiusura.**
+2. **Scarica il francese offline nel traduttore.** Una famiglia è rimasta senza rete e non ha potuto leggere i cartelli.
+3. **Nell'ascensore del ponte tieni premuto il pulsante.** È una piattaforma aperta e si ferma se lo lasci.
+4. **Scendi nella cappella del ponte.** I gradini si notano appena.
+5. **Porta un maglione, anche a maggio.** L'edificio non è riscaldato.
+6. **Non contare sul pranzo uscendo alle due.** Mangia prima.
+7. **Guarda quale mostra c'è.** Quella di Macha Makeïeff dura fino al 3 gennaio 2027.
+8. **Usa il secondo giorno.** Il combinato vale anche domani: lascia il ponte per la mattina.
+9. **Chiedi della salita senza gradini alla cattedrale** se hai un passeggino. Lo consiglia una famiglia che ha dovuto portarlo a mano.
+
+---
+
 ## Errori da evitare
 
 - **Comprare due biglietti separati.** 22 € invece di 19,50 €.
@@ -126,6 +161,17 @@ Il palazzo offre la sua web app gratuita anche in italiano, e il biglietto del p
 
 **Posso lasciare i bagagli?**
 C'è un guardaroba al palazzo e un deposito custodito al ponte per chi visita. Per le valigie grandi usa un deposito in centro.
+
+**Se ne scelgo uno solo, palazzo o ponte?**
+Il palazzo: due ore di visita per 16 €. Il ponte è breve, ma a 3,50 € in più con il combinato è difficile dire di no.
+
+---
+
+## Con il biglietto in tasca
+
+Il più facile è fatto. La visita riesce se arrivi con due ore libere, qualcosa nello stomaco e un'idea di chi abitava lì. Allora perfino le sale vuote cominciano a riempirsi.
+
+Inseriscila nella giornata con i nostri [programmi ora per ora](/how-to-visit-avignon/), o guarda [cosa vedere dopo](/things-to-see-in-avignon/). I papi hanno lasciato tracce in tutta la città, e la [passeggiata con audioguida](/avignon-self-guided-walking-tour/) le segue a partire dalle mura.
 
 ---
 

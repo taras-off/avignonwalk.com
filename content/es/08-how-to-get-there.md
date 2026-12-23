@@ -13,6 +13,8 @@ Llegar a Aviñón es fácil; los últimos seis kilómetros, un poco menos. Dos e
 
 Si llegas a Centre, el casco antiguo empieza al cruzar la calle, igual que nuestro [paseo con audioguía por Aviñón](#audio): la primera parada está en las murallas, a dos minutos del andén.
 
+Sirve tanto si llegas en tren como en coche, bici o crucero. Encontrarás tiempos de viaje, la diferencia entre las dos estaciones, las últimas salidas de la noche, lo que cuesta aparcar según la temporada y dónde dejar la maleta. Horarios y tarifas comprobados con [Orizo](https://www.orizo.fr/) y la [oficina de turismo](https://avignon-tourisme.com/) el 23 de diciembre de 2026.
+
 ---
 
 ## Tiempos de viaje
@@ -74,7 +76,7 @@ En julio y agosto los subterráneos son más caros: en el del palacio, 3,20 € 
 
 **Los domingos** no hay lanzadera regular a Piot. Cruza a pie el puente Daladier y de paso ves la mejor vista de la ciudad. **Altura máxima:** 1,90 m en los subterráneos, así que nada de furgonetas ni cofres de techo.
 
-En la calle, dentro de las murallas, se paga de 9:00 a 19:00 de lunes a sábado, con un máximo de cuatro horas. Un conductor que llegó hacia las 8:00 aparcó sin dar vueltas.
+En la calle, dentro de las murallas, se paga de 9:00 a 19:00 de lunes a sábado, con un máximo de cuatro horas. Si vas en coche al rastro de Villeneuve, al otro lado del río, madruga: una visitante llegó hacia las 8:00 y aún encontró buen sitio.
 
 Durante el festival, las puertas y calles del centro se cierran a los coches de 12:00 a 2:00.
 
@@ -113,6 +115,60 @@ Arrastrar una maleta por los adoquines hasta la plaza del palacio solo se hace u
 
 ---
 
+## Si llegas tarde, pronto o en domingo
+
+En la estación TGV casi todos los problemas son de reloj. Al repasar los horarios para esta página vimos que el autobús 10 no circula ningún domingo. Mejor saberlo antes de pisar el andén.
+
+| Llegas | Lo mejor | Si no |
+|---|---|---|
+| **Entre semana, de día** | Lo primero que salga: tren, 20 o 10 | Taxi |
+| **Sábado** | Autobús 20 o tren | Autobús 10, cada 50 minutos aprox. |
+| **Domingo** | Autobús 20 o tren | Taxi |
+| **Después de las 20:00** | Tren lanzadera | Taxi |
+| **Después de las 22:00 aprox.** | Taxi reservado | Un hotel junto a la TGV |
+| **1 de mayo** | Tren o taxi | El 20 no circula |
+
+---
+
+## Lo que cuesta el último tramo para dos
+
+| Para entrar en la ciudad | Dos adultos, solo ida |
+|---|---|
+| **Autobús 10 o 20** | 2,80 € |
+| **Tren lanzadera** | Unos 6,60 € |
+| **P+R Italiens o Piot con lanzadera** | Gratis |
+| **Parking del palacio, tres horas** | 7,20 €, u 8,40 € en julio y agosto |
+
+Ida y vuelta en autobús sale por 5,60 € para dos. Si vas a usar más autobuses ese día, dos pases de 24 horas cuestan 7 €.
+
+---
+
+## ¿Tren o coche?
+
+| | Tren | Coche |
+|---|---|---|
+| **Solo para Aviñón** | Mejor: se va andando a todo | Una carga que pagas por aparcar |
+| **Para Arlés, Marsella, Nîmes** | Buenos regionales | Tiempo parecido, más el parking |
+| **Para el Luberon y la lavanda** | Difícil sin excursión | La mayor libertad |
+| **Durante el festival** | Mucho mejor | Puertas cerradas de 12:00 a 2:00 |
+
+Un buen término medio: ven en tren, ve Aviñón a pie y alquila coche solo el día que salgas hacia los pueblos.
+
+---
+
+## Consejos prácticos para el viaje
+
+1. **Deja margen con el autobús 20.** La viajera que lo recomienda avisa de que puede retrasarse.
+2. **Coge el pase de 24 horas** a partir de tres viajes. Cuesta 3,50 €.
+3. **Saca la cámara en el puente Daladier.** Es la mejor llegada gratuita.
+4. **Apunta dónde has aparcado.** Italiens tiene 1.600 plazas y todas se parecen.
+5. **Guarda los billetes sin conexión.**
+6. **Mide el cofre del techo antes de salir de casa.** En los subterráneos, 1,90 m.
+7. **Si solo vienes a cenar, usa la tarifa de noche:** 2 € de 19:00 a 1:00, salvo julio y agosto.
+8. **Deja primero el equipaje.** Las taquillas quedan de camino entre la estación Centre y la calle principal.
+
+---
+
 ## Errores que conviene evitar
 
 - **Reservar un hotel «en la estación» sin mirar en cuál.**
@@ -141,6 +197,17 @@ Sí, unos 15 minutos desde Avignon Centre por Cours Jean Jaurès y Rue de la Ré
 
 **¿Hay tren directo de París a Aviñón?**
 Sí, unas 2 h 40, casi siempre hasta Avignon TGV.
+
+**¿Hasta qué hora se puede ir de la TGV al centro?**
+La última lanzadera sale entre las 21:45 y las 22:15, según el día. El autobús 20 termina hacia las 20:00. Más tarde, reserva taxi.
+
+---
+
+## Ya casi estás
+
+Llegar a Aviñón exige una sola decisión: qué estación. A partir de ahí todo se hace andando, y pocas ciudades tienen un cartel de bienvenida como estas murallas.
+
+Antes de salir, mira los [horarios del palacio](/palais-des-papes-tickets/) para que cuadren con el tren y elige un [plan de uno o dos días](/how-to-visit-avignon/). Si llegas a Centre con una hora libre, empieza allí mismo [el paseo con audioguía](/avignon-self-guided-walking-tour/): la primera historia habla de los muros que tienes delante.
 
 ---
 

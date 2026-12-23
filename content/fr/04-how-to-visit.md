@@ -13,6 +13,8 @@ h1: "Visiter Avignon : programmes pour une demi-journée, un jour et deux jours
 
 Ces programmes laissent de la marge pour flâner. Pour la partie à pied, notre [balade audio dans Avignon](#audio) va des remparts au fleuve, et vous la mettez en pause pour le marché, le palais et le déjeuner.
 
+La page est pensée pour une première visite, sans voiture et sans groupe. Elle dit dans quel ordre faire les choses, quoi laisser si le temps manque, et comment sauver la journée quand il pleut, quand c’est lundi ou quand le train a du retard. Horaires vérifiés le 23 décembre 2026 ; le plan ci-dessous montre à quel point tout est proche.
+
 ---
 
 ## Un jour à Avignon, heure par heure
@@ -32,6 +34,10 @@ Ces programmes laissent de la marge pour flâner. Pour la partie à pied, notre 
 Cela fonctionne de mars à octobre. De début novembre à mi-décembre et de début janvier à début février, le palais et le pont ferment à 17 h : allez au pont vers 13 h 30 et au palais avant 14 h 30.
 
 *Le billet jumelé vaut aussi le lendemain. Si l’après-midi déborde, gardez le pont pour le matin.*
+
+---
+
+<figure class="map"><img src="/img/map-avignon-1000.webp" srcset="/img/map-avignon-640.webp 640w, /img/map-avignon-1000.webp 1000w" sizes="(max-width:760px) 100vw, 720px" width="1000" height="920" loading="lazy" alt="Plan du centre d’Avignon avec les principaux lieux numérotés"><figcaption>1 palais des Papes · 2 pont d’Avignon · 3 cathédrale et Rocher des Doms · 4 Petit Palais · 5 place de l’Horloge · 6 Les Halles · 7 rue des Teinturiers · 8 musée Calvet · 9 musée Lapidaire · A gare Avignon Centre · B Porte de l’Oulle (bus 20) · C la vue de carte postale, sur la Barthelasse. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></figcaption></figure>
 
 ---
 
@@ -76,9 +82,12 @@ Un groupe parti chercher à manger vers 14 h a eu bien du mal. Deux solutions 
 
 Ce que des voyageurs ont payé :
 
-- petit-déjeuner dans un café touristique : environ 11 €, et il était bon ;
-- déjeuner pour deux place du Palais, entrecôtes et boissons : 70 € ;
-- plats du soir dans la vieille ville : 25 à 30 €.
+| Repas | Payé | Leur avis |
+|---|---|---|
+| **Petit-déjeuner dans un café touristique** | Environ 11 € | Bon |
+| **Déjeuner pour deux place du Palais**, entrecôtes et boissons | 70 € | Une viande réussie, l’autre dure |
+| **Plat du soir dans la vieille ville** | 25–30 € | Cher, mais le foie gras était excellent |
+| **Assiette de fromages** | 18 € | Même restaurant |
 
 La boulangerie reste le petit-déjeuner le moins cher, mais souvent sans table. Pour une spécialité, demandez des **papalines**, petits chocolats roses à la liqueur d’origan. C’est meilleur que ça n’en a l’air.
 
@@ -110,6 +119,37 @@ Les murs du palais sont épais, mais il n’y a pas de climatisation.
 
 ---
 
+## Quand le programme déraille
+
+Les imprévus se ressemblent. Voici ceux qu’il vaut la peine d’anticiper.
+
+| Ce qui arrive | Que faire |
+|---|---|
+| **Le train a deux heures de retard** | Laissez les rues du sud, mangez, voyez le palais, gardez le pont pour la fin |
+| **Il se met à pleuvoir à onze heures** | Palais le matin, ruelles l’après-midi |
+| **Les Halles sont fermées** | Un pique-nique de boulangerie au square Agricol-Perdiguier |
+| **Il y a la queue au palais** | Commencez par le pont : le billet jumelé vaut pour les deux |
+| **Le jardin du Rocher est fermé** | Allez chercher la vue sur le pont Daladier |
+| **Tout le monde est fatigué à trois heures** | Les musées gratuits ont des sièges, et personne ne vérifie ce que vous avez regardé |
+
+Le billet jumelé aide, puisqu’il vaut deux jours. Un hôtel intra-muros aussi : une demi-heure de repos l’après-midi vaut mieux qu’un monument de plus.
+
+---
+
+## Conseils pratiques pour la journée
+
+1. **Choisissez votre table avant 12 h 30.** Entre deux et sept, beaucoup de cuisines sont fermées.
+2. **Louez un vélo par beau temps.** Une voyageuse a trouvé la ville juste assez grande pour que cela vaille le coup.
+3. **Prenez le café et la viennoiserie séparément.** Les boulangeries ont rarement des tables.
+4. **Goûtez la fougasse** aux olives, à l’oignon ou aux anchois. Elle supporte une journée dans un sac.
+5. **Avec une poussette, préférez de grandes roues.** Les petites tressautent sur les pavés.
+6. **Emportez de l’eau l’été** et remplissez la gourde avant le palais.
+7. **Laissez la voiture dehors.** Les parkings gratuits ont des navettes du lundi au samedi.
+8. **Lisez la carte avant de vous asseoir le soir.** Des voyageurs entrés au hasard ont payé 25 à 30 € le plat.
+9. **Ressortez le soir.** La place du Palais est éclairée, gratuite et calme hors saison.
+
+---
+
 ## Les erreurs à éviter
 
 - **Le palais d’abord, les Halles après.** Elles seront fermées.
@@ -136,6 +176,14 @@ Dîner, bars à vin, place du Palais illuminée, et en été des visites du pala
 
 **Peut-on visiter Avignon le dimanche ?**
 Oui, c’est même un bon jour : musées, Halles, palais et pont sont ouverts. Seuls certains bus manquent.
+
+---
+
+## À vous de composer
+
+Une bonne journée à Avignon comprend un monument payant, un long repas et au moins un mauvais virage. Si vous avez les trois, c’est réussi.
+
+Vérifiez maintenant les [tarifs et horaires](/palais-des-papes-tickets/) à votre date et choisissez [les lieux qui vous tentent vraiment](/things-to-see-in-avignon/). Pour une compagnie qui ne marche jamais trop vite, il y a la [balade audioguidée](/avignon-self-guided-walking-tour/) : elle va dans le même sens que le programme d’un jour et s’interrompt pour le déjeuner.
 
 ---
 

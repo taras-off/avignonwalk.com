@@ -13,6 +13,8 @@ We sell one of the options on this page, so read it with that in mind. We have t
 
 Ours is the [Avignon audio guide](#audio): 23 stops, an offline map and about an hour and a half of audio for the streets between the city walls and the bridge. It does not take you inside the palace.
 
+You will find prices, lengths and languages side by side, three sample days with their full cost, and a short list of questions to ask before you pay anyone. The comparison is meant for independent travellers with one or two days in the city. If you are organising a group of thirty, call the [tourist office](https://avignon-tourisme.com/en/) instead; they do this every day. Everyone else can decide in about five minutes.
+
 ---
 
 ## Your options side by side
@@ -105,6 +107,61 @@ These are not the same product: one is the town, the other the palace with entry
 
 ---
 
+## Three sample days and what they cost
+
+Prices are per adult and include entry. Food and transport are up to you.
+
+| Your day | What it includes | Total |
+|---|---|---|
+| **On your own** | Palace and bridge (€19.50), audio guide (€9.99) | €29.49 |
+| **Palace with a guide** | Guided palace tour (€20), bridge (€6), audio guide (€9.99) | €35.99 |
+| **City only** | Audio guide, free museums, cathedral, walls | €9.99 |
+
+The middle option costs €6.50 more than the first and gives you a person to ask. If medieval politics interests you at all, it is the one we would recommend.
+
+---
+
+## Which option for whom
+
+| Travellers | Palace | City |
+|---|---|---|
+| **Couple on a weekend trip** | Guided tour | Audio guide |
+| **Family with small children** | Ticket and baby carrier, one hour | Little train or half the audio walk |
+| **Family with teenagers** | Web app, so they set the pace | Audio guide, one phone each if possible |
+| **Solo traveller** | Guided tour, for the company | Audio guide in the evening |
+| **Cruise passenger with four hours** | Ticket only | The walk between the bridge and Place de l'Horloge |
+| **Second visit** | Exhibition or summer evening visit | The southern lanes |
+
+Notice that hardly anyone in this table needs a guide for everything. The palace is where explanations matter most, because the walls are bare. In the streets there is plenty to see, and what you need is somebody to tell you which door to look at.
+
+---
+
+## What each option does badly
+
+Every format has a weak spot, and sales pages rarely mention it.
+
+- **The guided palace tour** runs at fixed times, and you cannot linger over the frescoes.
+- **A group walk through town** moves at the speed of its slowest member. In July, that is the person looking for shade.
+- **A private guide** is only as good as the guide. Ask what they specialise in.
+- **The tourist train** has a view of the traffic.
+- **Our audio guide** needs a charged phone and a bit of initiative. Nobody will remind you to start walking.
+- **The palace web app** depends on the palace Wi-Fi and on having earphones with you.
+
+---
+
+## Practical tips for choosing a tour
+
+1. **Book the guided palace tour before you book anything else.** The rest of the day bends around it more easily.
+2. **Take the tour early and the walk late**, or the other way round in summer.
+3. **Ask about group size.** Fifteen people and forty people are different products.
+4. **For wine country, go with a driver.** The traveller above tasted at four or five estates.
+5. **Pack your own sandwich for lavender tours.** One traveller did and was glad of it, because stops are short.
+6. **Wear closed shoes in the lavender fields.** Another went in ballet flats and met sand and sharp stones.
+7. **Listen to a sample before buying any audio guide.** You will spend an hour and a half with that voice.
+8. **Keep some coins for a tip.** It is customary after a free walk and welcome after a good one.
+
+---
+
 ## Mistakes to avoid
 
 - **Paying for a private tour and still not entering the palace.** Read the inclusions.
@@ -130,6 +187,17 @@ For the palace, its own web app. For the streets, ours has 23 stops and works of
 
 **Do I need to book the audio guide for a date?**
 No. The order form shows a date, but access lasts a year.
+
+**Is the little tourist train worth it?**
+If walking is difficult, yes. It takes 45 minutes and leaves from the palace square about every half hour. If you walk well, you will see more on foot.
+
+---
+
+## So, who should show you Avignon?
+
+Most people do best with a mix: an expert for the palace, their own feet for the town. It costs less than a full guided day and leaves room for the café you did not plan.
+
+Check the dates and prices on our [ticket page](/palais-des-papes-tickets/), then see how the pieces fit into [one day or two](/how-to-visit-avignon/). If the walking part is going to be yours, have a look at [what the audio walk covers](/avignon-self-guided-walking-tour/) and play the sample. You will know within a minute whether it suits you.
 
 ---
 

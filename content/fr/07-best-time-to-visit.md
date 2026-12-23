@@ -7,11 +7,13 @@ h1: "Quand visiter Avignon : mois par mois et heure par heure"
 
 # Quand visiter Avignon : mois par mois et heure par heure
 
-**En bref :** Mai, juin, septembre et début octobre conviennent à presque tout le monde : il fait bon, le palais ouvre longtemps et l’on circule. Juillet, c’est le Festival, du 3 au 24 juillet 2027, et souvent plus de 31 °C. De novembre à février, il fait froid et calme, mais le palais ouvre tous les jours. En toute saison, le plus tranquille est avant 10 h.
+**En bref :** Mai, juin, septembre et début octobre conviennent à presque tout le monde : il fait bon et le palais ouvre longtemps. Juillet, c’est le Festival, du 3 au 24 juillet 2027, et souvent plus de 31 °C. De novembre à février, il fait froid et calme, mais le palais ouvre tous les jours. En toute saison, le plus tranquille est avant 10 h.
 
 Il n’y a pas de mauvais mois pour Avignon, seulement de mauvaises surprises. Certains débarquent en plein Festival sans savoir qu’il existe. D’autres font leur valise pour le Midi en janvier et rencontrent le mistral.
 
 La pierre est belle en toute saison. Avec la [balade audio](#audio), vous choisissez aussi votre heure, ce qui compte en juillet plus que le mois lui-même.
+
+Cette page aide à choisir un mois, puis une heure. Vous y trouverez la météo, l’affluence, les dates du Festival 2027, la vérité sur la lavande et ce qui ferme en hiver. Nous avons vérifié les dates auprès des organisateurs et les horaires auprès des sites, et nous le disons quand personne n’a de chiffre fiable.
 
 ---
 
@@ -106,6 +108,61 @@ Un voyageur tombé par hasard sur Millévin y a trouvé un défilé de vignerons
 
 ---
 
+## Quel jour de la semaine ?
+
+On parle toujours du mois, mais le jour change beaucoup de choses.
+
+| Jour | Pour | Contre |
+|---|---|---|
+| **Lundi** | Palais et pont ouverts, rues calmes | Musées, cathédrale et Halles fermés |
+| **Mardi–mercredi** | Tout est ouvert | Rien de sérieux |
+| **Jeudi** | Marché le matin à Villeneuve | – |
+| **Samedi** | Marché place des Carmes, 8 h–13 h | Rues commerçantes très fréquentées |
+| **Dimanche** | Musées et Halles ouverts | Moins de bus, commerces en partie fermés |
+
+Si vous avez le choix, venez un mardi ou un jeudi.
+
+---
+
+## Que mettre dans la valise
+
+| Saison | À prendre | Parce que |
+|---|---|---|
+| **Hiver** | Bonnet, écharpe, chaussettes chaudes | Du vent dehors, pas de chauffage au palais |
+| **Printemps** | Plusieurs couches, un coupe-vent | Place au soleil et pont en plein vent le même matin |
+| **Été** | Chapeau, gourde, petit parapluie, antimoustique | Chaleur, averses, moustiques dans les patios |
+| **Automne** | Veste légère, chaussures qui supportent l’eau | Les pluies d’octobre |
+
+---
+
+## Quoi réserver, et quand
+
+| Quoi | En juillet | Le reste de l’année |
+|---|---|---|
+| **Hôtel intra-muros** | Plusieurs mois avant | Quelques semaines ; plus tôt pour Pâques et les ponts |
+| **Places du Festival** | Dès l’ouverture, après le programme d’avril | – |
+| **Palais** | En ligne, avant de partir | En ligne en saison, le jour même en hiver |
+| **TGV** | Le plus tôt possible | Deux ou trois semaines avant |
+| **Excursion lavande ou vin** | Une semaine ou plus | Quelques jours |
+
+Ces délais sont nos conseils. Pour le Festival, seules comptent les dates de [festival-avignon.com](https://festival-avignon.com/) et du [site du Off](https://www.festivaloffavignon.com/).
+
+---
+
+## Conseils pratiques selon la saison
+
+1. **L’été, faites la sieste.** Un voyageur a renoncé à marcher au soleil par 35 °C et n’est ressorti que le soir.
+2. **En juillet, asseyez-vous près de la porte** dans les petits théâtres. Certaines salles sont étouffantes.
+3. **Osez un spectacle en langue étrangère.** Plusieurs sont surtitrés en français.
+4. **L’hiver, demandez comment le logement est chauffé.** Une climatisation réversible n’est pas un radiateur.
+5. **Au printemps, au camping, prenez un emplacement au soleil.** L’ombre, recherchée en août, est froide en avril.
+6. **Passez le troisième jeudi de novembre** pour le vin primeur et les vignerons en costume.
+7. **À vélo, partez face au mistral.** Il vous ramènera.
+8. **Pensez au changement d’heure.** Fin octobre, la nuit tombe vers 17 h 30.
+9. **Au Festival, venez en train.** Les portes sont fermées aux voitures dès midi.
+
+---
+
 ## Les erreurs à éviter
 
 - **Réserver en juillet sans regarder les dates du Festival.** Les prix montent, le bruit aussi.
@@ -133,6 +190,17 @@ Les maximales de juillet tournent autour de 31–32 °C en moyenne, avec des jo
 
 **Le Rocher des Doms est-il ouvert en hiver ?**
 Oui, avec des horaires plus courts. En 2026-2027, une partie est aussi fermée pour travaux.
+
+**Quand la lavande fleurit-elle près d’Avignon ?**
+Visez la mi-juillet. Cela varie avec l’altitude et la météo, et début juin est trop tôt.
+
+---
+
+## Choisissez votre semaine
+
+Vous hésitez encore ? Prenez la deuxième quinzaine de mai ou la mi-septembre et arrêtez de lire. Vous aurez des soirées douces, un palais ouvert longtemps et une table dehors.
+
+Réglez ensuite le pratique : [trains et parkings](/how-to-get-to-avignon/), [billets](/palais-des-papes-tickets/), puis [programme du jour](/how-to-visit-avignon/). Quel que soit le mois, gardez un matin très tôt. Avignon est alors à ceux qui sont réveillés, et la [balade audio](/avignon-self-guided-walking-tour/) s’écoute dans les meilleures conditions.
 
 ---
 

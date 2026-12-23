@@ -13,6 +13,8 @@ Die meisten Stadtpläne verbinden Palast, Brücke und Place de l'Horloge, die Si
 
 Der [Audioguide für Avignon](#audio) macht aus beiden Hälften einen Spaziergang. Sie folgen der Karte auf dem Smartphone und starten jede Geschichte, wenn Sie am richtigen Ort stehen. Niemand wartet auf Sie, und niemand drängt Sie an einer Bäckerei vorbei.
 
+Diese Seite ist für Sie, wenn Sie gern in Ihrem eigenen Tempo gehen und wissen möchten, was Sie vor sich haben. Sie erfahren, was der Rundgang enthält, wann Sie am besten starten, wie Palast und Brücke hineinpassen und welche Kleinigkeiten einen schönen Vormittag verderben können. Wir machen den Guide selbst und sagen deshalb auch, was er nicht leistet.
+
 ---
 
 ## Das ist enthalten
@@ -96,6 +98,48 @@ Laden Sie im Hotel herunter, nicht erst an der ersten Station. Danach brauchen S
 
 ---
 
+## Für wen der Rundgang passt und für wen nicht
+
+| Sie | Unsere ehrliche Antwort |
+|---|---|
+| **mögen Geschichten lieber als Jahreszahlen** | Ja, so ist der Guide geschrieben |
+| **reisen mit Kindern ab etwa 8 Jahren** | Ja, in zwei Teilen mit Pause in der Markthalle |
+| **kennen bisher nur den Palast** | Ja, fast die ganze Strecke wird neu sein |
+| **möchten diskutieren und fragen** | Nehmen Sie lieber eine Führung |
+| **haben insgesamt anderthalb Stunden** | Diesmal nicht: Sehen Sie Platz und Brücke |
+
+---
+
+## Wo Sie Pause machen können
+
+Die Route hat eine natürliche Mitte: Die Markthalle ist Station 13 von 23. Die erste Hälfte gehört dem ruhigen Süden, die zweite den großen Plätzen und dem Fluss.
+
+| Ort | Gut für | Zu beachten |
+|---|---|---|
+| **Rue des Teinturiers** | Kaffee am Kanal | Vor zehn ruhig, abends lebhaft |
+| **Les Halles** | Zweites Frühstück, frühes Mittagessen | Schließt um 14 Uhr, montags zu |
+| **Place de l'Horloge** | Toiletten, Karussell, ein Getränk | Die Lage kostet mit |
+| **Palastplatz** | Sitzen auf den Stufen | Im Sommer wenig Schatten |
+| **Ufer an der Brücke** | Das letzte Foto | Dem Mistral ausgesetzt |
+
+Eine Reisende, die um halb zehn mit dem Rad durch die Stadt fuhr, nannte das die beste Art, Avignon bei warmem Wetter zu sehen. Der Rundgang folgt demselben Prinzip: früh, langsam, mit Pausen.
+
+---
+
+## Praktische Tipps für den Rundgang
+
+1. **Gehen Sie vor 11 Uhr los, wenn Sie zum Markt wollen.** Die erste Hälfte dauert mit den Geschichten über eine Stunde.
+2. **Lassen Sie ein Ohr frei.** Räder und Lieferwagen teilen sich die engen Straßen.
+3. **Setzen Sie sich bei längeren Geschichten.** Eine Bank, eine Stufe oder ein Brunnen ist fast immer in der Nähe.
+4. **Nehmen Sie etwas Kleingeld** für die Marktstände mit.
+5. **Heben Sie eine Jacke für den Schluss auf.** Die letzten Stationen liegen am Fluss, dort spürt man den Wind.
+6. **Bei Regen warten Sie in der Markthalle** und gehen danach weiter.
+7. **Schauen Sie an den Ecken nach oben.** Viele Madonnen stehen über Augenhöhe.
+8. **Lassen Sie Kinder auf Play drücken.** Dann laufen sie bis zur nächsten Nummer.
+9. **Speichern Sie das Palastticket vor dem Eingang auf dem Handy.** Die Mauern blockieren das Netz.
+
+---
+
 ## Fehler, die Sie vermeiden können
 
 - **1,5 Stunden für die Dauer des Besuchs halten.** So lang ist das Audio. Mit Pausen wird es ein halber Tag.
@@ -127,6 +171,14 @@ Ja, an einem Smartphone mit geteilten Kopfhörern oder einem Adapter.
 
 **Kann ich den Rundgang auf mehrere Tage verteilen?**
 Ja. Der Zugang gilt ein Jahr.
+
+---
+
+## Ihre erste Station
+
+Planen müssen Sie nichts. Laden Sie die Tour heute Abend, stellen Sie den Wecker etwas zu früh und stehen Sie an der Mauer, solange die Fensterläden noch zu sind.
+
+Wenn Sie auch hineinmöchten, klären Sie zuerst die [Tickets für Palast und Brücke](/palais-des-papes-tickets/) und sehen dann, wie alles in unsere [Pläne für ein oder zwei Tage](/how-to-visit-avignon/) passt. Mensch oder Kopfhörer? Wir vergleichen beides, [ohne so zu tun, als gewinne immer unser Angebot](/avignon-guided-vs-self-guided-tour/). Eine Hörprobe finden Sie oben auf dieser Seite.
 
 ---
 

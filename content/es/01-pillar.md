@@ -13,6 +13,8 @@ Todos los niños franceses cantan la canción del puente de Aviñón. Bastantes 
 
 Esta guía es para quien quiere algo más: qué entrada te conviene, qué está cerrado por obras, a qué hora se vacían las calles y qué habrían querido saber otros viajeros. Si además te apetecen las historias, nuestro [paseo con audioguía por Aviñón](#audio) empieza en las murallas, cerca de la estación, y termina junto al puente: 23 paradas, mapa sin conexión y alrededor de hora y media de audio que pones tú.
 
+También encontrarás lo que los folletos callan: por qué el lunes complica el plan, qué aparcamientos son gratis y en qué se diferencian los [horarios oficiales](https://palais-des-papes.com/) de lo que cuentan artículos antiguos.
+
 ---
 
 ## Aviñón de un vistazo
@@ -37,7 +39,7 @@ Esta guía es para quien quiere algo más: qué entrada te conviene, qué está 
 
 En 1309 un papa se instaló aquí en vez de en Roma. Sus sucesores se quedaron buena parte del siglo XIV, y una ciudad mediana junto a un río tuvo que alojar de golpe a una corte, a sus banqueros, a sus abogados y a todo el que quería pedirles algo. Casi todo lo que vienes a ver salió de aquellas prisas.
 
-El resultado es muy compacto: el mayor palacio gótico del mundo, una catedral, un puente roto y un jardín sobre una roca, a pocos minutos unos de otros y dentro de unas murallas que puedes rodear a pie. La UNESCO inscribió el conjunto en 1995.
+El resultado es muy compacto: el mayor palacio gótico del mundo, una catedral, un puente roto y un jardín sobre una roca, a pocos minutos unos de otros y dentro de unas murallas que puedes rodear a pie. La [UNESCO inscribió el conjunto](https://whc.unesco.org/es/list/228) en 1995.
 
 A qué viene la gente:
 
@@ -190,7 +192,9 @@ No. Es un producto aparte de TouringBee: 9,99 €, válido un año y sin conexi�
 
 ## Sigue explorando
 
-Abre la página que responde a tu siguiente duda.
+Ya sabes más de Aviñón que la mayoría de quienes bajan del tren. Elige un día que no sea lunes, decide si te quedas uno o dos y compra la entrada conjunta. La ciudad hace el resto, sobre todo a primera hora, cuando las calles están vacías y las panaderías no.
+
+El palacio y el puente cuentan lo que hicieron aquí los papas y los constructores. Para lo que ocurrió en las calles de en medio, llévate [nuestro paseo con audioguía](#audio). Si no, abre la página que responde a tu siguiente duda.
 
 - [Entradas y horarios del palacio y el puente](/palais-des-papes-tickets/)
 - [Cómo visitar Aviñón: planes por horas](/how-to-visit-avignon/)
