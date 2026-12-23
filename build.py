@@ -265,7 +265,7 @@ def footer(lang):
 BOKUN_JS = """<script>/* Bókun engine: lazy (first interaction or 3 s), never on load; first tap on mobile is caught and replayed */
 (function(){var st=0,q=null;function load(){if(st)return;st=1;var s=document.createElement('script');s.async=true;
 s.src='https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=%s';
-s.onload=function(){st=2;if(q){var el=q;q=null;setTimeout(function(){el.click();},700);}};document.body.appendChild(s);}
+s.onload=function(){var n=0,t=setInterval(function(){var w=document.querySelector('.bokun-widgets-cart-wrapper');if((w&&w.offsetHeight&&w.offsetHeight<120)||++n>60){clearInterval(t);setTimeout(function(){document.documentElement.classList.add('tbcart');},300);}},150);st=2;if(q){var el=q;q=null;setTimeout(function(){el.click();},700);}};document.body.appendChild(s);}
 ['mouseover','touchstart','scroll','keydown','pointerdown'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true});});setTimeout(load,3000);
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.bokunButton');if(!a||st===2||a.dataset.tbq)return;
 e.preventDefault();a.dataset.tbq='1';q=a;load();setTimeout(function(){if(q===a){q=null;window.location.href=a.href;}},5000);},true);})();</script>""" % CHANNEL

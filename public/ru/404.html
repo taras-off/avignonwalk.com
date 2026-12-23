@@ -131,6 +131,8 @@ h1,h2,h3,.brand,.fbrand{font-family:Georgia,"Iowan Old Style","Times New Roman",
 .pc-note{margin:12px 0 0;font-size:14px;line-height:1.45;color:var(--muted)}
 section.land .prose>h2:not(:first-child),section.land details.faq+h2{margin-top:40px}
 .pc-price{line-height:1.25}
+/* Bokun first draws its cart bubble 700 px tall and then shrinks it: keep it hidden until it has its final size (CLS) */
+html:not(.tbcart) .bokun-widgets-cart-wrapper{visibility:hidden!important}
 </style><script>try{localStorage.setItem('_zaraz___zarazConsentLanguage','"ru"')}catch(e){}</script></head><body><a class="skip" href="#main">Перейти к содержанию</a><header class="top"><div class="wrap topbar">
 <a class="brand" href="/ru/"><img src="/img/logo.png" width="34" height="34" alt="Avignon Walk logo">Avignon<span>Walk</span></a>
 <div class="navr"><details class="menu"><summary>Статьи ▾</summary><div class="dropdown">
