@@ -24,7 +24,7 @@ PRODUCT = '1043223'                                 # avignont1
 SKU = 'avignont1'
 TODAY = '2026-12-23'
 SITE_NAME = 'Avignon Walk'
-ANALYTICS = False   # set True only once Zaraz + the consent banner are live: it brings back the "Cookie settings" link. Update legal/*.json (Analytics) at the same time
+ANALYTICS = True   # Zaraz (GA4 + consent banner) is live on the zone; shows the "Cookie settings" link
 COOKIE_LINK = '<a href="#" onclick="if(window.zaraz&&zaraz.showConsentModal){{zaraz.showConsentModal();}}return false;">{}</a>'
 HERO = ('palace-from-rhone-768.webp', 'palace-from-rhone-1600.webp')
 PRODUCT_IMG = 'app-palace-1024.webp'

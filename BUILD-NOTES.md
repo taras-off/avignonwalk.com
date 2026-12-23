@@ -30,5 +30,7 @@ palais-des-papes.com, avignon-tourisme.com, avignon.fr, orizo.fr, festival-avign
 | August 2027 | New palace prices (last change: 1 August 2026) |
 | November 2027 | Winter hours table for 2027-28, Millevin date |
 
-## Analytics
-Page code calls Zaraz (consent language, events) but Zaraz itself is configured in Cloudflare, not here.
+## Hosting (23 December 2026)
+- Worker `avignonwalk-com` deploys on push to main. Attached by the route `avignonwalk.com/*`, not by a custom domain. The proxied A and CNAME records imported from Namecheap only carry the route and the www redirect: do not delete them without adding the root as a custom domain.
+- NS nile/opal.ns.cloudflare.com set at Namecheap. Always Use HTTPS on. Redirect rule www -> root, 301, query kept. AI crawlers allowed.
+- Zaraz copied from dubrovnikwalk.com: GA4 G-VT08P699TS (IP hidden), "TB click events", consent banner in the site languages, colours changed to this site's.
