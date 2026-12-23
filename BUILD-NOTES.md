@@ -34,3 +34,4 @@ palais-des-papes.com, avignon-tourisme.com, avignon.fr, orizo.fr, festival-avign
 - Worker `avignonwalk-com` deploys on push to main. Attached by the route `avignonwalk.com/*`, not by a custom domain. The proxied A and CNAME records imported from Namecheap only carry the route and the www redirect: do not delete them without adding the root as a custom domain.
 - NS nile/opal.ns.cloudflare.com set at Namecheap. Always Use HTTPS on. Redirect rule www -> root, 301, query kept. AI crawlers allowed.
 - Zaraz copied from dubrovnikwalk.com: GA4 G-VT08P699TS (IP hidden), "TB click events", consent banner in the site languages, colours changed to this site's.
+- Consent banner language: Zaraz injects its loader at the end of <head>, after our own scripts, so `zaraz.set('__zarazConsentLanguage')` in <head> does nothing and the banner falls back to English. We write the localStorage key `_zaraz___zarazConsentLanguage` instead, which the loader reads.
