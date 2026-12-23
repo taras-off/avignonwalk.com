@@ -1,0 +1,142 @@
+---
+slug: avignon-guided-vs-self-guided-tour
+seo_title: "Avignon Tours: Guided or Self-Guided? Honest Compare"
+meta: "Guided tour, official palace tour, tourist train, day trip or audio guide in Avignon: prices, languages, who each option suits and when a guide is worth paying for."
+h1: "Avignon Tours Compared: With a Guide or on Your Own?"
+---
+
+# Avignon Tours Compared: With a Guide or on Your Own?
+
+**Quick answer:** For the palace interior, the official guided tour at €20 is good value, because entry is included and the rooms need explaining. For the old town, an audio guide at €9.99 gives you the stories without a fixed time. A private guide makes sense for groups of five or more, or if you love asking questions.
+
+We sell one of the options on this page, so read it with that in mind. We have tried to say clearly when ours is the wrong choice. There are several such cases.
+
+Ours is the [Avignon audio guide](#audio): 23 stops, an offline map and about an hour and a half of audio for the streets between the city walls and the bridge. It does not take you inside the palace.
+
+---
+
+## Your options side by side
+
+| Option | Price | Length | Best for |
+|---|---|---|---|
+| **Official palace tour** | €20, entry included | 1 h 30 | First visit to the palace, curious adults |
+| **"Avignon in the time of the popes"** | See the palace website | 2 h 30, town and palace | Medieval history in French or English |
+| **Group walking tour of the town** | Varies by company | About 2 h | People who like company |
+| **Private guide** | By quote, per group | 2–3 h | Families and groups who share the cost |
+| **Little tourist train** | €11 (paid by a traveller) | 45 min | Tired legs, small children |
+| **TouringBee audio guide** | €9.99 | 1.5 h of audio, half a day with breaks | Independent travellers |
+| **Free web app of the palace** | Free with your ticket | As long as you like | The palace rooms |
+
+*Official prices checked on 23 December 2026.*
+
+---
+
+## When a guide is worth the money
+
+**Inside the palace.** Many rooms are empty, and visitors regularly come out saying so. A good guide fills them with cooks, clerks and cardinals. The official 1 h 30 tour costs €20 against €16 for the plain ticket, so you pay €4 for the explanation. That is hard to beat. Reduced price €15, seniors €18, under 10 free.
+
+**On a day out of town.** The Pont du Gard, the Luberon villages and the wine country around Châteauneuf-du-Pape are awkward by public transport. One traveller on a small-group wine tour saw four or five estates in a day, and nobody had to stay sober for the drive. [Compare day trips from Avignon](#gyg) by departure point and by how long you really stop.
+
+**If you travel in a group.** A private guide charges per group, so six people pay a sixth each. For two it is a luxury.
+
+**If you want to argue with someone.** An audio guide does not answer back.
+
+---
+
+## When you are better off on your own
+
+- You stop every few minutes for photographs.
+- You have children, whose schedule beats everyone's.
+- You don't know when your train will arrive.
+- You want to walk in the evening, when the guides have gone home.
+- You would like the commentary in Russian, Italian or Spanish on a date when no group runs.
+
+There is a quieter reason too. A group of 25 cannot stand in a lane two metres wide and hear anything.
+
+---
+
+## The palace app or our audio guide?
+
+They do different jobs, so many visitors use both.
+
+| | Palace web app | TouringBee audio guide |
+|---|---|---|
+| **Covers** | Palace rooms | The old town, 23 stops outdoors |
+| **Price** | Included in the ticket | €9.99 |
+| **Connection** | Palace Wi-Fi | Offline after download |
+| **Languages** | Seven, including EN, FR, DE, ES, IT | EN, FR, ES, DE, IT, RU |
+| **Style** | Information by room | Stories, with a route to follow |
+
+And a book or a blog? Free and fine. You will spend the day looking down instead of up, that's all.
+
+---
+
+## What it costs for different groups
+
+| Group | Audio guide | Official palace tour |
+|---|---|---|
+| **One person** | €9.99 | €20 |
+| **Couple** | From €9.99 on one phone, shared earphones | €40 |
+| **Parents with two teenagers (10–17)** | From €9.99 | €70 |
+
+These are not the same product: one is the town, the other the palace with entry. The cheapest complete day for two adults is two combined tickets (€39) and one audio guide, just under €49 in all.
+
+---
+
+## How to choose in one minute
+
+1. Is the palace the reason you came? Take the official tour.
+2. Is the city the reason? Take the audio walk and add the bridge.
+3. No car, and dreaming of lavender? Spend the money on a day trip.
+4. Coming in July? Do your walking before 11:00. Guided or not, the heat is the same.
+5. Fewer than three hours in town? Skip all tours, walk to the square and the bridge, and enjoy it.
+
+> **On "free" tours.** Tip-based walks are paid for with tips, and guides count on them. If you take one, budget for it. It is only fair.
+
+---
+
+## Before you book any tour
+
+- Check whether **entry is included**. "Tour of the palace square" is not a tour of the palace.
+- Check the **meeting point**. The palace square is large, and in summer it is full of people holding umbrellas.
+- Check the **language**. A bilingual tour takes twice as long to say half as much.
+- Check the **stop times** on day trips. Five villages in one day means five car parks.
+- Check the **cancellation terms** if you depend on a train.
+
+---
+
+## Mistakes to avoid
+
+- **Paying for a private tour and still not entering the palace.** Read the inclusions.
+- **Expecting our guide to cover palace rooms.** It does not.
+- **Taking the little train to "see everything".** It cannot enter the narrow lanes.
+- **Doing the lavender trip in early June.** One traveller found the fields still green; they suggest going around mid-July.
+
+---
+
+## FAQ
+
+**Is a guided tour of the Palais des Papes worth it?**
+Yes for most adults. It adds €4 to the normal ticket and makes the empty rooms much easier to read.
+
+**Are there English tours in Avignon?**
+Yes. The 2 h 30 town and palace tour runs in French and English. Dates vary by season, so check the palace calendar.
+
+**Can I visit Avignon without a guide?**
+Easily. The old town is compact, and the palace has a free web guide.
+
+**What is the best audio guide for Avignon?**
+For the palace, its own web app. For the streets, ours has 23 stops and works offline; we make it, so listen to the sample first and decide.
+
+**Do I need to book the audio guide for a date?**
+No. The order form shows a date, but access lasts a year.
+
+---
+
+## Continue exploring
+
+- [Avignon: the complete guide](/)
+- [Self-guided walking tour of Avignon](/avignon-self-guided-walking-tour/)
+- [Palace and bridge tickets](/palais-des-papes-tickets/)
+- [How to visit Avignon: plans by the hour](/how-to-visit-avignon/)
+- [What to see in Avignon](/things-to-see-in-avignon/)
